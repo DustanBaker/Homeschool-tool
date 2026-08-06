@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elora's Homeschool Guide</title>
+<style>
+/* ===== ELORA'S COTTAGECORE PURPLE THEME ===== */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Caveat:wght@400;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Crimson Text', Georgia, serif;
+  background: linear-gradient(135deg, #f5eff7 0%, #ede0f0 50%, #e8e0f5 100%);
+  background-attachment: fixed;
+  color: #3d2b56;
+  line-height: 1.7;
+  padding: 20px;
+}
+body.dark-mode { background: linear-gradient(135deg, #1a0e2e 0%, #1e1035 50%, #15102a 100%); color: #d4c8e8; }
+
+.container { max-width: 920px; margin: 0 auto; }
+
+h1 { text-align: center; font-size: 32px; font-family: 'Cinzel', serif; font-weight: 700; color: #4a2c6e; margin-bottom: 5px; text-shadow: 1px 1px 2px rgba(74,44,110,0.15); letter-spacing: 1px; }
+body.dark-mode h1 { color: #d4a8e8; text-shadow: 0 0 20px rgba(212,168,232,0.3); }
+.subtitle { text-align: center; color: #7a5c9a; font-size: 15px; margin-bottom: 30px; font-style: italic; }
+body.dark-mode .subtitle { color: #a888c4; }
+h2 { font-size: 23px; font-family: 'Cinzel', serif; color: #4a2c6e; margin-top: 35px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid #c9a0dc; letter-spacing: 0.5px; }
+body.dark-mode h2 { color: #d4a8e8; border-bottom-color: #5a3a7a; }
+h3 { font-size: 18px; font-family: 'Crimson Text', serif; font-weight: 600; color: #5a3d7a; margin-top: 22px; margin-bottom: 10px; }
+body.dark-mode h3 { color: #b898d4; }
+p { margin-bottom: 12px; }
+ul { margin-left: 22px; margin-bottom: 15px; }
+li { margin-bottom: 6px; }
+a { color: #7c3aed; text-decoration: none; }
+a:hover { text-decoration: underline; }
+body.dark-mode a { color: #c4a8f0; }
+
+.section { background: rgba(255,255,255,0.75); border-radius: 14px; padding: 28px; margin-bottom: 22px; box-shadow: 0 3px 15px rgba(74,44,110,0.08); border: 1px solid rgba(200,160,220,0.3); }
+body.dark-mode .section { background: rgba(30,16,50,0.7); border-color: rgba(120,80,160,0.3); box-shadow: 0 3px 15px rgba(0,0,0,0.3); }
+
+.nature-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin: 15px 0; }
+.nature-card { background: rgba(245,235,250,0.6); border-radius: 10px; padding: 16px; border: 1px solid rgba(180,140,200,0.2); transition: transform 0.2s, box-shadow 0.2s; }
+.nature-card:hover { transform: translateY(-3px); box-shadow: 0 5px 18px rgba(74,44,110,0.15); }
+body.dark-mode .nature-card { background: rgba(40,24,60,0.6); border-color: rgba(100,60,140,0.3); }
+.nature-card .emoji { font-size: 28px; display: block; margin-bottom: 8px; }
+.nature-card h4 { color: #5a3d7a; font-size: 15px; margin-bottom: 6px; font-family: 'Cinzel', serif; }
+body.dark-mode .nature-card h4 { color: #d4a8e8; }
+.nature-card p { font-size: 14px; line-height: 1.5; color: inherit; }
+
+.schedule-block { background: rgba(240,230,250,0.5); border-left: 4px solid #9b7cbf; padding: 12px 16px; margin-bottom: 12px; border-radius: 0 8px 8px 0; }
+.schedule-block .block-title { font-weight: bold; color: #7c3aed; font-size: 15px; margin-bottom: 6px; }
+body.dark-mode .schedule-block { background: rgba(50,30,70,0.5); }
+body.dark-mode .schedule-block .block-title { color: #c4a8f0; }
+
+table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+th { background: #9b7cbf; color: white; padding: 8px 12px; text-align: left; font-size: 14px; border-radius: 6px 6px 0 0; }
+td { padding: 8px 12px; border-bottom: 1px solid rgba(180,140,200,0.2); font-size: 14px; }
+body.dark-mode td { border-bottom-color: rgba(100,60,140,0.3); }
+
+.encouragement { background: rgba(232,245,233,0.6); border-radius: 14px; padding: 24px; margin-top: 10px; border: 2px solid #a5d6a7; }
+.encouragement p { margin-bottom: 15px; }
+.encouragement strong { color: #2E7D32; }
+body.dark-mode .encouragement { background: rgba(30,50,35,0.5); border-color: #3a6a3e; }
+body.dark-mode .encouragement strong { color: #8ad88e; }
+
+.tip { background: rgba(230,240,255,0.5); border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; border-left: 3px solid #7c7cbf; }
+.tip-title { font-weight: bold; color: #5a4a9a; margin-bottom: 4px; }
+body.dark-mode .tip { background: rgba(30,25,50,0.5); }
+
+.hidden-learning-item { background: rgba(255,253,231,0.6); border-radius: 8px; padding: 12px 16px; margin-bottom: 10px; border-left: 4px solid #d4a017; }
+body.dark-mode .hidden-learning-item { background: rgba(50,40,20,0.5); }
+
+button { font-family: 'Cinzel', serif; cursor: pointer; transition: all 0.2s; }
+.print-btn { background: #7c3aed; color: white; border: none; padding: 10px 22px; border-radius: 20px; font-size: 14px; margin: 5px; }
+.print-btn:hover { background: #5a2da8; transform: scale(1.05); }
+.dark-toggle { background: transparent; border: 2px solid #7c3aed; color: #7c3aed; padding: 8px 18px; border-radius: 20px; font-size: 13px; }
+.dark-toggle:hover { background: #7c3aed; color: white; }
+body.dark-mode .dark-toggle { border-color: #c4a8f0; color: #c4a8f0; }
+body.dark-mode .dark-toggle:hover { background: #c4a8f0; color: #1a0e2e; }
+
+/* COLORFUL TABS */
+.tab-nav { display: flex; flex-wrap: wrap; gap: 4px; position: sticky; top: 0; z-index: 100; background: linear-gradient(135deg, #f3e8f5 0%, #e8ddf0 100%); padding: 10px 8px; border-bottom: 3px solid #9b7cbf; margin-bottom: 22px; border-radius: 0 0 12px 12px; box-shadow: 0 2px 12px rgba(74,44,110,0.1); }
+body.dark-mode .tab-nav { background: linear-gradient(135deg, #1a0e2e 0%, #221235 100%); border-bottom-color: #5a3a7a; }
+.tab-button { background: transparent; border: 2px solid transparent; padding: 9px 14px; border-radius: 10px; font-size: 13px; cursor: pointer; font-family: 'Cinzel', serif; white-space: nowrap; transition: all 0.25s ease; opacity: 0.7; }
+.tab-button:hover { opacity: 1; transform: translateY(-2px); }
+.tab-button.active { opacity: 1; color: white !important; border-color: transparent !important; }
+.tab-button[data-tab="home"] { color: #7c3aed; }
+.tab-button[data-tab="home"]:hover, .tab-button[data-tab="home"].active { background: #7c3aed; }
+.tab-button[data-tab="sick-day"] { color: #e6519a; }
+.tab-button[data-tab="sick-day"]:hover, .tab-button[data-tab="sick-day"].active { background: #e6519a; }
+.tab-button[data-tab="calm-down"] { color: #5c8a7a; }
+.tab-button[data-tab="calm-down"]:hover, .tab-button[data-tab="calm-down"].active { background: #5c8a7a; }
+.tab-button[data-tab="learning"] { color: #1a73e8; }
+.tab-button[data-tab="learning"]:hover, .tab-button[data-tab="learning"].active { background: #1a73e8; }
+.tab-button[data-tab="nature-journal"] { color: #2e7d32; }
+.tab-button[data-tab="nature-journal"]:hover, .tab-button[data-tab="nature-journal"].active { background: #2e7d32; }
+.tab-button[data-tab="junk-journal"] { color: #e65100; }
+.tab-button[data-tab="junk-journal"]:hover, .tab-button[data-tab="junk-journal"].active { background: #e65100; }
+.tab-button[data-tab="sourdough"] { color: #b8860b; }
+.tab-button[data-tab="sourdough"]:hover, .tab-button[data-tab="sourdough"].active { background: #b8860b; }
+.tab-button[data-tab="whimsical"] { color: #d4188a; }
+.tab-button[data-tab="whimsical"]:hover, .tab-button[data-tab="whimsical"].active { background: #d4188a; }
+.tab-button[data-tab="chores"] { color: #5e35b1; }
+.tab-button[data-tab="chores"]:hover, .tab-button[data-tab="chores"].active { background: #5e35b1; }
+.tab-button[data-tab="home-life"] { color: #6d4c41; }
+.tab-button[data-tab="home-life"]:hover, .tab-button[data-tab="home-life"].active { background: #6d4c41; }
+.tab-button[data-tab="seasons"] { color: #c62828; }
+.tab-button[data-tab="seasons"]:hover, .tab-button[data-tab="seasons"].active { background: #c62828; }
+.tab-button[data-tab="records"] { color: #455a64; }
+.tab-button[data-tab="records"]:hover, .tab-button[data-tab="records"].active { background: #455a64; }
+.tab-button[data-tab="tough-questions"] { color: #6a1b9a; }
+.tab-button[data-tab="tough-questions"]:hover, .tab-button[data-tab="tough-questions"].active { background: #6a1b9a; }
+.tab-button[data-tab="owning-it"] { color: #f57f17; }
+.tab-button[data-tab="owning-it"]:hover, .tab-button[data-tab="owning-it"].active { background: #f57f17; }
+
+.tab-content { display: none; }
+.tab-content.active { display: block; animation: fadeIn 0.4s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+.floral-divider { text-align: center; margin: 20px 0; font-size: 20px; color: #c9a0dc; letter-spacing: 8px; }
+body.dark-mode .floral-divider { color: #5a3a7a; }
+.corner-decor { position: fixed; font-size: 24px; opacity: 0.15; pointer-events: none; z-index: 1; }
+.corner-decor.top-left { top: 10px; left: 10px; }
+.corner-decor.top-right { top: 10px; right: 10px; }
+.corner-decor.bottom-left { bottom: 10px; left: 10px; }
+.corner-decor.bottom-right { bottom: 10px; right: 10px; }
+
+.script-card { background: rgba(240,230,250,0.5); border-radius: 10px; padding: 16px; margin-bottom: 12px; border-left: 4px solid #9b7cbf; }
+.script-card .question { font-weight: bold; color: #4a2c6e; font-size: 15px; margin-bottom: 6px; }
+.script-card .answer { color: #5a3d7a; font-size: 14px; font-style: italic; }
+body.dark-mode .script-card { background: rgba(40,24,60,0.5); }
+body.dark-mode .script-card .question { color: #d4a8e8; }
+body.dark-mode .script-card .answer { color: #b898d4; }
+
+.resource { margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid rgba(180,140,200,0.2); }
+.resource:last-child { border-bottom: none; }
+.resource-name { font-weight: bold; font-size: 16px; color: #4a2c6e; }
+body.dark-mode .resource-name { color: #d4a8e8; }
+.resource-price { color: #2e7d32; font-weight: bold; font-size: 14px; }
+
+.checklists-container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 15px; }
+.checklist { flex: 1; min-width: 300px; background: rgba(255,255,255,0.7); border-radius: 14px; padding: 22px; box-shadow: 0 2px 10px rgba(74,44,110,0.1); }
+.checklist.older { border-top: 6px solid #1a73e8; }
+.checklist.younger { border-top: 6px solid #e65100; }
+.checklist h3 { text-align: center; margin-bottom: 5px; font-size: 20px; }
+.older h3 { color: #1565C0; }
+.younger h3 { color: #E65100; }
+body.dark-mode .checklist { background: rgba(30,16,50,0.6); }
+.ck-subtitle { text-align: center; font-size: 12px; color: #777; margin-bottom: 12px; }
+.checklist-days { display: flex; gap: 5px; justify-content: center; margin-bottom: 15px; }
+.day-box { border: 2px solid #ddd; border-radius: 6px; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: bold; color: #555; }
+.checklist-section-title { font-weight: bold; font-size: 14px; margin: 12px 0 8px 0; padding-bottom: 4px; border-bottom: 1px solid rgba(180,140,200,0.2); }
+.older .checklist-section-title { color: #1565C0; }
+.younger .checklist-section-title { color: #E65100; }
+.checklist ul { list-style: none; margin-bottom: 12px; }
+.checklist li { display: flex; align-items: flex-start; gap: 8px; padding: 6px 0; font-size: 14px; line-height: 1.4; }
+.ck-box { width: 20px; height: 20px; border: 2px solid #999; border-radius: 4px; flex-shrink: 0; margin-top: 1px; }
+.hidden-learning-box { background: rgba(250,250,250,0.5); border-radius: 8px; padding: 12px; margin-top: 10px; }
+.hidden-learning-box-title { font-weight: bold; font-size: 13px; margin-bottom: 4px; }
+.older .hidden-learning-box-title { color: #1565C0; }
+.younger .hidden-learning-box-title { color: #E65100; }
+.hidden-learning-note { font-size: 11px; color: #777; font-style: italic; margin-bottom: 8px; line-height: 1.4; }
+.hidden-learning-line { border-bottom: 1px solid #ccc; height: 22px; margin-bottom: 4px; }
+.checklist-footer { text-align: center; margin-top: 15px; font-size: 11px; color: #999; }
+.print-note { text-align: center; margin-top: 10px; font-size: 13px; color: #666; }
+
+.cleanup-checklist-wrap { max-width: 700px; margin: 30px auto 0; background: rgba(255,255,255,0.8); border: 2px solid #9C27B0; border-radius: 14px; padding: 30px; page-break-inside: avoid; }
+.cleanup-checklist-wrap h3 { text-align: center; color: #6A1B9A; font-size: 22px; margin-bottom: 4px; }
+.cleanup-checklist-sub { text-align: center; font-size: 13px; color: #888; margin-bottom: 20px; }
+.cleanup-checklist-section { margin-bottom: 18px; }
+.cleanup-checklist-section h4 { color: #7B1FA2; font-size: 15px; margin-bottom: 8px; padding-bottom: 4px; border-bottom: 1px solid #e1bee7; }
+.cleanup-checklist-section label { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; line-height: 1.5; margin-bottom: 6px; cursor: pointer; }
+.cleanup-checklist-section input[type="checkbox"] { margin-top: 3px; flex-shrink: 0; width: 16px; height: 16px; }
+.cleanup-checklist-reminder { text-align: center; font-style: italic; font-size: 14px; color: #6A1B9A; margin-top: 16px; padding: 12px; background: rgba(243,229,245,0.5); border-radius: 8px; }
+.cleanup-print-btn { display: block; margin: 0 auto 16px; background: #9C27B0; color: #fff; border: none; padding: 10px 22px; border-radius: 8px; font-size: 14px; cursor: pointer; }
+.cleanup-print-btn:hover { background: #6A1B9A; }
+
+@media print {
+  body { background: white; padding: 0; }
+  body.dark-mode { background: white; color: #333; }
+  .section { box-shadow: none; break-inside: avoid; }
+  .tab-nav { display: none; }
+  .tab-content { display: block !important; page-break-after: always; }
+  .no-print, .corner-decor, .dark-toggle { display: none; }
+  .checklists-container { gap: 30px; }
+  .checklist { min-width: 45%; box-shadow: none; }
+  @page { size: landscape; margin: 0.5in; }
+  .checklists-section { page-break-before: always; }
+  .cleanup-print-btn { display: none; }
+  .cleanup-checklist-wrap { page-break-before: always; border: none; padding: 0.5in; max-width: 100%; }
+}
+@media (max-width: 700px) {
+  .checklists-container { flex-direction: column; }
+  .checklist { min-width: 100%; }
+  .nature-grid { grid-template-columns: 1fr; }
+}
+
+</style>
+</head>
+<body>
+<div class="corner-decor top-left">🌸</div>
+<div class="corner-decor top-right">🦋</div>
+<div class="corner-decor bottom-left">🌿</div>
+<div class="corner-decor bottom-right">🌸</div>
+<div class="container">
+<h1>Elora's Homeschool Guide</h1>
+<p class="subtitle">Curriculum, seasons, sourdough, nature journals, and the gentle art of learning together.</p>
+<div style="text-align: center; margin-bottom: 15px;">
+<button class="dark-toggle" id="dark-btn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+<button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
+</div>
+<div class="tab-nav">
+<button class="tab-button active" data-tab="home" onclick="showTab('home')">🏠 Home</button>
+<button class="tab-button" data-tab="sick-day" onclick="showTab('sick-day')">🤒 Sick Day</button>
+          <button class="tab-button" data-tab="calm-down" onclick="showTab('calm-down')">🧘 Calm Down</button>
+<button class="tab-button" data-tab="learning" onclick="showTab('learning')">📚 Learning</button>
+<button class="tab-button" data-tab="nature-journal" onclick="showTab('nature-journal')">🌿 Nature Journal</button>
+<button class="tab-button" data-tab="junk-journal" onclick="showTab('junk-journal')">📓 Junk Journal</button>
+<button class="tab-button" data-tab="sourdough" onclick="showTab('sourdough')">🍞 Kids Sourdough</button>
+<button class="tab-button" data-tab="whimsical" onclick="showTab('whimsical')">✨ Whimsical</button>
+<button class="tab-button" data-tab="field-trips" onclick="showTab('field-trips')">🗺️ Field Trips</button>
+<button class="tab-button" data-tab="chores" onclick="showTab('chores')">🧹 Chore Lists</button>
+<button class="tab-button" data-tab="home-life" onclick="showTab('home-life')">🏡 Home Life</button>
+<button class="tab-button" data-tab="seasons" onclick="showTab('seasons')">🍂 Seasons</button>
+<button class="tab-button" data-tab="records" onclick="showTab('records')">📋 Records</button>
+<button class="tab-button" data-tab="tough-questions" onclick="showTab('tough-questions')">💬 Tough Questions</button>
+<button class="tab-button" data-tab="owning-it" onclick="showTab('owning-it')">🛡️ Owning It</button>
+</div>
+
+<div class="tab-content active" id="tab-home">
+<div class="section" style="text-align: center; padding: 20px 0;">
+<p style="font-size: 18px; color: #6b4c8a; margin-bottom: 10px;">Welcome, Elora! This is your homeschool home — everything you need, organized into tabs.</p>
+<p style="font-size: 14px; color: #888; margin-bottom: 0;">Curriculum, seasons, sourdough, nature journals, and the gentle art of learning together.</p>
+</div>
+
+<div class="section">
+<h2>🌸 Our Daily Rhythm</h2>
+<p>A gentle framework — not a rigid schedule. Move things around based on energy, baby needs, and life.</p>
+
+<h3>Morning</h3>
+<table class="schedule-table">
+<tr><th>Time</th><th>What We Do</th></tr>
+<tr><td>Rise & Shine</td><td>Breakfast together, get dressed, quick tidy</td></tr>
+<tr><td>Morning Block 1</td><td>7.5yo: Math (independent) · 4yo: Khan Academy Kids · Mama: coffee + nurse baby</td></tr>
+<tr><td>Morning Block 2</td><td>7.5yo: Phonics + Spelling · 4yo: Short activity with Mama · Then independent play</td></tr>
+</table>
+
+<h3>Afternoon</h3>
+<table class="schedule-table">
+<tr><th>Time</th><th>What We Do</th></tr>
+<tr><td>Lunch</td><td>Simple meal together, clean up</td></tr>
+<tr><td>Afternoon Block 1</td><td>7.5yo: Grammar + Handwriting · 4yo: Starfall or PBS Kids · Mama: nurse baby, nap time</td></tr>
+<tr><td>Afternoon Block 2</td><td>Both: Story of the World audiobook + coloring or blocks</td></tr>
+<tr><td>Afternoon Block 3</td><td>7.5yo: Daily Science + free reading · 4yo: Read-aloud with Mama</td></tr>
+</table>
+
+<h3>Friday — Light Day</h3>
+<p>Spelling test (10 min), read-aloud time, library trip, nature walk, then free play. The rest of Friday is free.</p>
+
+<h3>Weekly Rhythm at a Glance</h3>
+<ul>
+<li><strong>Mon–Thu:</strong> Core blocks (math, phonics, grammar, science, history)</li>
+<li><strong>Friday:</strong> Catch-up, reading, nature, library, free play</li>
+<li><strong>Every day:</strong> Read-aloud, outdoor time, lots of free play</li>
+</ul>
+<p style="margin-top: 10px; font-style: italic; color: #888;">See the Learning tab for detailed curriculum by subject and child.</p>
+</div>
+
+<div class="section">
+    <div class="encouragement">
+      <h2 style="border: none; margin-top: 0;">Encouragement for Elora</h2>
+      <p><strong>Your kids don't need perfect. They need you.</strong> The days that go well and the days that fall apart — your kids are watching you show up for all of them. The resilience you're modeling by keeping going even when it's hard? That's the most important thing they'll learn this year. Not math. Not phonics. How to handle a hard season with grace.</p>
+      <p><strong>The 7.5 year old will be fine.</strong> Kids in independent curriculum learn self-direction, time management, and problem-solving — skills most kids don't develop until high school. He's getting them now. And if he misses some math facts or grammar lessons because the baby needed you? He'll catch up. Kids are sponges. They bounce back fast.</p>
+      <p><strong>The 4 year old doesn't need much.</strong> Pre-K is about play, stories, and curiosity. If they do Khan Academy Kids a few times a week, get read to daily, and have time to play and explore, they're ahead of most kids in traditional Pre-K. Don't stress about doing enough. You're doing enough.</p>
+      <p><strong>The newborn won't remember any of this.</strong> But the older two will remember that you were there. That you read to them. That you made it work even when it was hard.</p>
+      <p><strong>This season is temporary.</strong> The newborn will sleep more. The 4 year old will get more independent. The schedule will get easier. You're in the hardest part right now. It gets better. Not all at once, but it does.</p>
+      <p><strong>Give yourself permission to drop things.</strong> If the schedule works for two days and falls apart on day three, that's a 67% success rate. In homeschooling, that's an A. You don't have to do everything every day. You just have to keep going.</p>
+      <p><strong>You're not behind. There is no behind.</strong> Homeschooling isn't a race. It's a relationship. Your kids are learning how to learn, how to think, and how to live together. That takes time. It's messy. It's worth it.</p>
+      <p style="text-align: center; margin-bottom: 0;"><strong>You've got this, Elora. And if you ever need another perspective, Janda's got you.</strong></p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<div id="tab-sick-day" class="tab-content">
+<div class="section">
+<h2>🤒 Sick Day Schedule (When Mama Is Down)</h2>
+<p>A gentle, no-pressure plan for the days you're barely functioning. This is the bare minimum — and it's enough.</p>
+
+<h3>The Bare Minimum Day</h3>
+<table class="schedule-table">
+<tr><th>Time</th><th>What Happens</th></tr>
+<tr><td>Morning</td><td>Couch snuggles + audiobook or podcast</td></tr>
+<tr><td>Mid-Morning</td><td>Independent play (blocks, coloring, fort with books)</td></tr>
+<tr><td>Lunch</td><td>Simple food + one read-aloud chapter (or audiobook)</td></tr>
+<tr><td>Afternoon</td><td>Quiet time for everyone — mama sleeps, kids read or play quietly</td></tr>
+<tr><td>Late Afternoon</td><td>Guilt-free screen time (movie, nature documentary)</td></tr>
+<tr><td>Evening</td><td>One couch read-aloud, even just a picture book</td></tr>
+</table>
+
+<h3>If You Have a Little More Energy</h3>
+<p>📚 <strong>Couch School</strong> — Read + discuss = literature. Done. <strong>7.5yo:</strong> reads to 4yo. <strong>4yo:</strong> listens and asks questions.</p>
+<p>🎨 <strong>Drawing While Mama Rests</strong> — Art class, done. <strong>Both:</strong> draw quietly while you rest nearby.</p>
+<p>🍳 <strong>Kitchen Help</strong> — Math + life skills. <strong>7.5yo:</strong> helps make lunch. <strong>4yo:</strong> sets the table.</p>
+<p>🌳 <strong>Backyard Time</strong> — Nature study from a chair. <strong>Both:</strong> play outside while you watch from a chair or blanket.</p>
+
+<h3>Things That Count as Learning on a Sick Day</h3>
+<ul>
+<li>Audiobooks = literature</li>
+<li>Blocks = engineering</li>
+<li>Helping with lunch = math + life skills</li>
+<li>Older reading to younger = teaching & fluency practice</li>
+<li>Resting = self-care (an important life skill to model!)</li>
+<li>Snuggling = connection (the foundation of all learning)</li>
+</ul>
+<p style="margin-top: 15px; font-style: italic; color: #6b4c8a;">A sick day is not a lost day. Your kids are learning that it's okay to rest.</p>
+</div>
+
+<div class="section">
+    <h2>When It All Falls Apart: Hidden Learning</h2>
+    <p>Some days the baby won't nap, the 4 year old melts down, the 7.5 year old can't focus, and nothing on the schedule happens. That's not failure — that's Tuesday with a newborn. Here's what to do instead. The day is not wasted. Your kids are still learning.</p>
+
+    <div class="hidden-learning-item">
+      <strong>Cooking together</strong> — Math (measuring, fractions, counting), reading (following a recipe), science (watching dough rise, eggs cook). The 7.5 year old reads the recipe and measures. The 4 year old pours and stirs. You were going to cook anyway.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Audiobooks</strong> — Turn on Charlotte's Web, Magic Tree House, My Father's Dragon, or Little House in the Big Woods. Both kids listen. The 7.5 year old practices comprehension and vocabulary. The 4 year old builds listening skills. You're feeding the baby and everyone's calm. That counts as school.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Nature walk</strong> — Walk outside. Ask questions: "What do you see? What's that bird doing? Why are those leaves different?" The 7.5 year old draws or writes what he sees. The 4 year old collects rocks and leaves. Science, observation, gross motor, and mental health all in one.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Board games and card games</strong> — Candy Land (colors, counting, turns), Go Fish (matching, memory), War (number comparison), Uno (colors, numbers, strategy). Math and logic for the older one, colors and counting for the younger one. Feels like play, not school.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Sorting and helping around the house</strong> — Sorting laundry by color is categorization. Setting the table is counting. Matching socks is pattern recognition. Putting away groceries is classification. They're learning and you're getting help.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Building and creating</strong> — Legos, blocks, magnatiles, cardboard boxes. Engineering, spatial reasoning, and planning for the older one. Fine motor and imaginative play for the younger one. Don't call it school — it IS school.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Drawing and storytelling</strong> — Give both kids paper and crayons. Ask them to draw a picture and tell you a story about it. The 7.5 year old writes his story. The 4 year old dictates hers. Language arts, fine motor, and creativity.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Library trip</strong> — If everyone's losing it at home, go to the library. The 7.5 year old picks books. The 4 year old goes to story time. You sit in a chair and breathe. Everyone comes home with new books. That's a full school day.
+    </div>
+
+    <div class="hidden-learning-item">
+      <strong>Watch something together and talk about it</strong> — Pick a documentary, nature show, or movie. Watch together. Talk after: What did you learn? What was your favorite part? What would you do in that situation? Comprehension, critical thinking, and connection. Everyone's resting.
+    </div>
+
+    <p style="margin-top: 15px; font-style: italic; color: #666;">The secret: hidden learning isn't a backup plan. It's how most real learning happens. The schedule is there for the days it works. Hidden learning is there for the days it doesn't. Both are valuable. Both count.</p>
+
+
+<div id="tab-calm-down" class="tab-content">
+<div class="section">
+<h2>🧘 Calm Down Corner</h2>
+<p>Meltdowns happen. Here's how to weather the storm — yours and theirs.</p>
+
+<h3>When the Storm Hits (In the Moment)</h3>
+<div class="cards">
+<div class="card"><h4>Stay Calm</h4><p><strong>What to do:</strong> Breathe. Slow your own body first.</p><p><strong>What they're learning:</strong> Big feelings don't scare mama away.</p></div>
+<div class="card"><h4>Get Low</h4><p><strong>What to do:</strong> Sit or kneel to their eye level.</p><p><strong>What they're learning:</strong> Safety comes from connection, not control.</p></div>
+<div class="card"><h4>Say Less</h4><p><strong>What to do:</strong> "I'm here." That's enough.</p><p><strong>What they're learning:</strong> They don't have to perform when overwhelmed.</p></div>
+<div class="card"><h4>Hold Space</h4><p><strong>What to do:</strong> Be nearby. Don't fix, don't leave, don't rush.</p><p><strong>What they're learning:</strong> Hard feelings pass. You're safe while they do.</p></div>
+<div class="card"><h4>Name It to Tame It</h4><p><strong>What to do:</strong> "You're feeling really frustrated right now."</p><p><strong>What they're learning:</strong> Emotions are nameable and manageable.</p></div>
+</div>
+
+<h3>The Co-Regulation Toolkit</h3>
+<div class="cards">
+<div class="card"><h4>Smell the Flower, Blow Out the Candle</h4><p>Sniff in like smelling a flower, blow out like blowing a candle. 5 times.</p></div>
+<div class="card"><h4>Count to 5 with Fingers</h4><p>Hold up fingers one at a time, counting slowly. Do it together.</p></div>
+<div class="card"><h4>Bear Hug</h4><p>Wrap them in a firm, gentle hug. Hold until you feel them soften.</p></div>
+<div class="card"><h4>Whisper</h4><p>Drop your voice to a whisper. They'll quiet down to hear you.</p></div>
+<div class="card"><h4>Hum or Sing Softly</h4><p>A familiar tune, barely audible. Let it fill the space.</p></div>
+</div>
+
+<h3>Sensory Reset Ideas</h3>
+<div class="cards">
+<div class="card"><h4>Cold Water</h4><p>Splash cold water on wrists or face. Or hold an ice cube.</p></div>
+<div class="card"><h4>Heavy Work</h4><p>Push against a wall, carry books, do animal walks (bear crawl, crab walk).</p></div>
+<div class="card"><h4>Sensory Bin</h4><p>Rice, beans, water, or kinetic sand. Let them dig and pour.</p></div>
+<div class="card"><h4>Playdough or Clay</h4><p>Squish, roll, pound. No instructions, just hands.</p></div>
+<div class="card"><h4>Crunchy Snock</h4><p>Carrots, crackers, pretzels. Or a cold drink through a straw.</p></div>
+<div class="card"><h4>Essential Oils</h4><p>Smell lavender, orange, or cedarwood from the bottle or a diffuser.</p></div>
+<div class="card"><h4>Weighted Blanket</h4><p>Wrap them in a weighted blanket or heavy quilt.</p></div>
+</div>
+
+<h3>Calm Down Corner Setup</h3>
+<div class="card">
+<p>A cozy spot that's not a punishment — it's a safe place to feel big feelings.</p>
+<ul>
+<li>A soft pillow and blanket</li>
+<li>Books about feelings (The Color Monster, When Sophie Gets Angry)</li>
+<li>Sensory items: stress ball, textured fabric, fidget toy</li>
+<li>A simple feelings chart with faces</li>
+<li>Headphones or a quiet music option</li>
+<li>A visual timer (not ticking)</li>
+<li>"I can calm down" choice cards with pictures</li>
+</ul>
+</div>
+
+<h3>Pre-Meltdown Warning Signs</h3>
+<div class="cards">
+<div class="card"><h4>Pacing or fidgeting</h4><p>Body can't settle — energy is building.</p></div>
+<div class="card"><h4>Voice getting louder or whiny</h4><p>Tone shift means regulation is slipping.</p></div>
+<div class="card"><h4>Clenched fists or jaw</h4><p>Tension is accumulating in the body.</p></div>
+<div class="card"><h4>Rigid body posture</h4><p>Stillness before the storm — they're bracing.</p></div>
+<div class="card"><h4>Refusing to cooperate</h4><p>"No" is easier than explaining what's wrong.</p></div>
+<div class="card"><h4>Hiding or withdrawing</h4><p>Shutting down is a meltdown too — just quieter.</p></div>
+</div>
+
+<h3>After the Storm (Reconnection)</h3>
+<div class="cards">
+<div class="card"><h4>Wait 20 Minutes</h4><p>Don't rehash immediately. The brain needs time to come back online.</p></div>
+<div class="card"><h4>Snuggle First</h4><p>Reconnect through touch. "That was a big feeling. You're safe now."</p></div>
+<div class="card"><h4>Problem-Solve Together</h4><p>When calm, ask "What could we try next time?" Let them brainstorm.</p></div>
+<div class="card"><h4>Forgive and Move On</h4><p>No grudge holding. Start fresh. If you lost your cool, repair it.</p></div>
+</div>
+
+<h3>Mama's Calm Down Reminder</h3>
+<div class="card">
+<p><strong>Before you react, ask yourself:</strong></p>
+<ul>
+<li>Is this a can't or a won't? (Most meltdowns are "can't")</li>
+<li>Am I regulated? (If not, take 3 breaths first)</li>
+<li>What does my child need right now? (Connection, not correction)</li>
+<li>Will this matter in 5 years? (Probably not. Let it go.)</li>
+</ul>
+<p style="text-align: center; font-size: 1.2em; margin-top: 20px;">You're not failing. This is the work. 🧘</p>
+</div>
+
+</div>
+</div>
+
+</div>
+
+<div class="tab-content" id="tab-learning">
+<div class="section">
+    <h2>Curriculum for the 7.5 Year Old</h2>
+    <p>All available through <a href="https://www.rainbowresource.com" target="_blank">Rainbow Resource</a></p>
+
+    <div class="resource">
+      <div class="resource-name">Math: Math Lessons for a Living Education Level 2 <span class="resource-price">~$39</span></div>
+      <p>Story-based math following twins Charlie and Charlotte on adventures. Full-color worktext he writes in directly. Once you get him started, he can mostly work through it alone. Answer key in the back.</p>
+      <p><strong>Alternative:</strong> Math Mammoth Grade 2 ($35-45). No story, just straight practice. Very independent.</p>
+    </div>
+
+    <div class="resource">
+      <div class="resource-name">Reading/Phonics: Explode the Code <span class="resource-price">~$10/book</span></div>
+      <p>If he's reading already, start around Book 4 or 5 for 2nd grade level. Straight workbooks — he opens it, does the pages, done. No teacher prep. If he's still building phonics, start at Book 1 or 2.</p>
+    </div>
+
+    <div class="resource">
+      <div class="resource-name">Spelling: Spelling Workout Level B <span class="resource-price">~$21 student / $30 bundle</span></div>
+      <p>36 lessons with puzzles, riddles, and proofreading. He can do daily practice on his own. You just give the weekly spelling test (10 min, once a week).</p>
+    </div>
+
+    <div class="resource">
+      <div class="resource-name">Grammar: Easy Grammar Grade 2 <span class="resource-price">~$13 workbook / $40 set</span></div>
+      <p>Rainbow Resource tags this as "Low Teacher Involvement." Short daily lessons, workbook-based.</p>
+    </div>
+
+    <div class="resource">
+      <div class="resource-name">Handwriting: Handwriting Without Tears Grade 2 <span class="resource-price">~$10-15</span></div>
+      <p>Very independent. He works through letter forms and words on his own.</p>
+    </div>
+
+    <div class="resource">
+      <div class="resource-name">History: Story of the World Volume 1: Ancient Times <span class="resource-price">~$15 book / $35-40 audio / $30 activity</span></div>
+      <p>Not independent by itself, BUT the audiobook version is the trick — he can listen on his own while building Legos or coloring, then do the activity book pages independently. Great for wiggly boys who listen better when their hands are busy.</p>
+    </div>
+
+    <div class="resource">
+      <div class="resource-name">Science: Evan-Moor Daily Science Grade 2 <span class="resource-price">~$20-25</span></div>
+      <p>30 weeks of short daily science passages and questions. Very independent.</p>
+      <p><strong>Alternative:</strong> Let's Read and Find Out Science books ($6-8 each). Great for kids who like facts over workbooks.</p>
+    </div>
+
+    <p><strong>Estimated total cost:</strong> About $130-160 for the whole year with student books only.</p>
+
+    <h3>Rainbow Resource Tips</h3>
+    <ul>
+      <li>Free curriculum consulting by phone or chat — call and say "independent, low-teacher-involvement for 2nd grade"</li>
+      <li>Look for "Low Teacher Involvement" tags when browsing</li>
+      <li>Order a free print catalog with detailed descriptions</li>
+      <li>Free shipping on orders over $50</li>
+    </ul>
+  </div>
+
+  <!-- FREE PRE-K -->
+  
+<div class="section">
+    <h2>Free Pre-K Resources for the 4 Year Old</h2>
+    <div class="resource">
+      <div class="resource-name">Khan Academy Kids (free app)</div>
+      <p>Best free Pre-K resource. Full curriculum — reading, math, social-emotional, language. Independent on a tablet. No ads. Start here.</p>
+    </div>
+    <div class="resource">
+      <div class="resource-name">Starfall (free at starfall.com)</div>
+      <p>Phonics, alphabet, simple math games. The 4 year old can navigate it independently.</p>
+    </div>
+    <div class="resource">
+      <div class="resource-name">Easy Peasy All-in-One Homeschool (free at allinonehomeschool.com)</div>
+      <p>"Getting Ready 1" level for Pre-K. Letter of the week, counting, shapes, colors. Each day laid out with links.</p>
+    </div>
+    <div class="resource">
+      <div class="resource-name">PBS Kids (free app and website)</div>
+      <p>Daniel Tiger for social-emotional, Sesame Street for letters and numbers, Wild Kratts for science. Great for when you need both hands free.</p>
+    </div>
+    <div class="resource">
+      <div class="resource-name">Preschool Mom (free at preschoolmom.com)</div>
+      <p>Free alphabet, number, shape, and theme printables. Print a batch on Sunday and have them ready in a bin.</p>
+    </div>
+    <div class="resource">
+      <div class="resource-name">1+1+1=1 (free at 1plus1plus1equals1.com)</div>
+      <p>Tot school and preschool printables. Cutting, gluing, tracing — good for keeping little hands busy.</p>
+    </div>
+    <div class="resource">
+      <div class="resource-name">Your local library</div>
+      <p>Free audio books, picture books, and weekly story time. The 4 year old gets read to, the baby gets out of the house, you get a break.</p>
+    </div>
+  </div>
+
+  <!-- SCHEDULE -->
+  
+<div class="section">
+    <h2>The Combined 4-Day Schedule</h2>
+    <p>Overlapping blocks — both kids doing something at the same time. The older one works independently while you do a short activity with the 4 year old.</p>
+
+    <div class="schedule-block">
+      <div class="block-title">Morning Block 1 (about 30 min)</div>
+      <ul>
+        <li><strong>7.5yo:</strong> Math lesson (independent) — 20-30 min</li>
+        <li><strong>4yo:</strong> Khan Academy Kids on tablet — 20-30 min</li>
+        <li><strong>You:</strong> Nurse the baby, drink coffee, check on math</li>
+      </ul>
+    </div>
+
+    <div class="schedule-block">
+      <div class="block-title">Morning Block 2 (about 30 min)</div>
+      <ul>
+        <li><strong>7.5yo:</strong> Explode the Code (15 min) + Spelling Workout (15 min)</li>
+        <li><strong>4yo:</strong> One short activity with you — letter page, printable, or 2-3 picture books — 15 min, then independent play</li>
+        <li><strong>You:</strong> 15 min focused with the 4 year old, then circulate</li>
+      </ul>
+    </div>
+
+    <div class="schedule-block">
+      <div class="block-title">Afternoon Block 1 (about 30 min)</div>
+      <ul>
+        <li><strong>7.5yo:</strong> Easy Grammar (1 page) + Handwriting (1 page) — 20 min</li>
+        <li><strong>4yo:</strong> Starfall or PBS Kids — 20 min</li>
+        <li><strong>You:</strong> Nurse the baby, put baby down for nap, breathe</li>
+      </ul>
+    </div>
+
+    <div class="schedule-block">
+      <div class="block-title">Afternoon Block 2 (about 30 min)</div>
+      <ul>
+        <li><strong>Both kids:</strong> Story of the World audiobook — the 4 year old can listen too! Give them coloring pages or blocks. The 7.5 year old does the activity book page.</li>
+      </ul>
+    </div>
+
+    <div class="schedule-block">
+      <div class="block-title">Afternoon Block 3 (about 15-20 min)</div>
+      <ul>
+        <li><strong>7.5yo:</strong> Daily Science (1 page) — 10 min, then free reading</li>
+        <li><strong>4yo:</strong> You read aloud 2-3 picture books or do a hands-on activity — 15 min</li>
+        <li><strong>You:</strong> Wrap up, check the checklist, hug everyone</li>
+      </ul>
+    </div>
+
+    <div class="schedule-block" style="border-left-color: #4CAF50;">
+      <div class="block-title" style="color: #4CAF50;">Friday — Catch-up & Light Day</div>
+      <ul>
+        <li>Spelling test (10 min with the 7.5 year old)</li>
+        <li>4 year old: Khan Academy Kids or free play</li>
+        <li>Read-aloud time with both kids</li>
+        <li>Library trip if possible</li>
+        <li>Nature walk or park time</li>
+        <li>Free reading and play — the rest of Friday is free</li>
+      </ul>
+    </div>
+
+    <h3>Weekly Rhythm at a Glance</h3>
+    <p><strong>7.5 year old:</strong></p>
+    <ul>
+      <li>Math: 4 days, 1 lesson/day</li>
+      <li>Explode the Code: 4 days, 2-3 pages/day</li>
+      <li>Spelling: 4 days practice + Friday test</li>
+      <li>Grammar: 4 days, 1 page/day</li>
+      <li>Handwriting: 4 days, 1 page/day</li>
+      <li>History: 4 days, 1 audiobook chapter + activity</li>
+      <li>Science: 4 days, 1 page/day</li>
+    </ul>
+    <p><strong>4 year old:</strong></p>
+    <ul>
+      <li>Khan Academy Kids: 4 days, 20-30 min</li>
+      <li>Starfall: 2-3 days, 20 min</li>
+      <li>Easy Peasy: letter/number of the week activities</li>
+      <li>Read-aloud with mom: daily, 15-20 min</li>
+      <li>PBS Kids: as needed</li>
+      <li>Library story time: weekly if available</li>
+    </ul>
+  </div>
+
+  <!-- TIPS -->
+  
+<div class="section">
+    <h2>Tips & Tricks for Managing Multiple Levels</h2>
+
+    <div class="tip">
+      <div class="tip-title">Anchor to routines, not the clock</div>
+      <p>Focus on the order, not the time. "After breakfast we do morning block, after lunch we do afternoon block." If the baby shifts everything two hours, the routine still works.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Use the baby's schedule as your framework</div>
+      <p>Nurse the baby during the older one's independent work. Use nap time for the one thing that needs you — spelling test or focused time with the 4 year old.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Prep on Sunday</div>
+      <p>Print the 4 year old's printables for the week. Stack the 7.5 year old's books in his spot. Monday morning becomes smooth instead of chaotic.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Give the older one a "morning basket"</div>
+      <p>Put all his books and supplies in a basket. He grabs it, works through it, and when the basket is empty, he's done. Builds independence.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Teach him not to interrupt</div>
+      <p>Rule: if you get stuck, skip it and move on. Come back later. Don't sit frozen waiting for mom. This keeps the whole day from stalling.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Combine where you can</div>
+      <p>Story of the World is already combined. Nature walks, read-alouds, cooking, and art can all be done together. The 4 year old doesn't need separate everything.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Let the 4 year old "do school" next to big brother</div>
+      <p>A blank notebook and crayons at the same table is "doing school" for a 4 year old. They just want to be included.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Use screen time strategically</div>
+      <p>Zero shame in PBS Kids or Khan Academy Kids to occupy one kid while you help the other. This is logistics, not failing. Screens that teach are a tool.</p>
+    </div>
+
+    <div class="tip">
+      <div class="tip-title">Have a "busy bin" for the 4 year old</div>
+      <p>Fill a bin with quiet activities — stickers, coloring books, lacing cards, puzzles, playdough. Only bring it out during school time. Rotate weekly.</p>
+    </div>
+  </div>
+
+  <!-- HIDDEN LEARNING -->
+  
+</div>
+
+  <!-- CLEANUP TIPS -->
+  
+</div>
+
+<div class="tab-content" id="tab-nature-journal">
+<div class="section">
+<h2>🌿 Nature Junk Journal</h2>
+<p>A hybrid journal that blends nature observation with creative junk journaling. Each prompt tells you what to collect, what to do with it, and what the kids are learning.</p>
+
+<h3>🍂 Fall Prompts</h3>
+<div class="nature-grid">
+<div class="nature-card"><span class="emoji">🌳</span><h4>Adopt a Tree</h4><p>Visit the same tree weekly. Press a leaf, do a bark rubbing, sketch what changed. <strong>7.5yo:</strong> sketches and writes observations. <strong>4yo:</strong> presses leaves and glues.</p></div>
+<div class="nature-card"><span class="emoji">🍃</span><h4>Leaf Press & Print</h4><p>Press leaves, paint and stamp them, sketch the vein patterns. <strong>7.5yo:</strong> identifies tree species. <strong>4yo:</strong> paints and stamps.</p></div>
+<div class="nature-card"><span class="emoji">🌰</span><h4>Seed Collection Pockets</h4><p>Glue small envelopes with seeds, sketch the plant they came from. <strong>7.5yo:</strong> labels and identifies. <strong>4yo:</strong> collects and glues.</p></div>
+<div class="nature-card"><span class="emoji">🍄</span><h4>Who Lives Here?</h4><p>Bark rubbing + draw what animals might shelter in this tree. <strong>Both:</strong> imagine and draw together.</p></div>
+<div class="nature-card"><span class="emoji">❄️</span><h4>Frost Watch</h4><p>Press the first frosty leaf, note the temperature, sketch the pattern. <strong>7.5yo:</strong> records temperature. <strong>4yo:</strong> observes and draws.</p></div>
+<div class="nature-card"><span class="emoji">🌻</span><h4>Last Bloom</h4><p>Press the last flower, collage around it with seed packets. <strong>Both:</strong> arrange and glue together.</p></div>
+<div class="nature-card"><span class="emoji">🫘</span><h4>Acorn to Oak</h4><p>Glue an acorn, sketch what it becomes, label the life cycle. <strong>7.5yo:</strong> draws the cycle. <strong>4yo:</strong> glues the acorn.</p></div>
+<div class="nature-card"><span class="emoji">🔥</span><h4>Cozy Campfire Page</h4><p>Charcoal rubbing from a fire, story about the day. <strong>7.5yo:</strong> writes the story. <strong>4yo:</strong> illustrates it.</p></div>
+</div>
+
+<h3>❄️ Winter Prompts</h3>
+<div class="nature-grid">
+<div class="nature-card"><span class="emoji">🪶</span><h4>Bird Feather & Sketch</h4><p>Tape a found feather, sketch the bird, note its behavior. <strong>7.5yo:</strong> identifies the bird. <strong>4yo:</strong> tapes and colors.</p></div>
+<div class="nature-card"><span class="emoji">🌡️</span><h4>Frost Pattern Tracing</h4><p>Trace frost off the window onto dark paper before it melts. <strong>Both:</strong> trace together — it's a race!</p></div>
+<div class="nature-card"><span class="emoji">🌲</span><h4>Evergreen Press & Compare</h4><p>Press needles, bark rubbing, compare with bare tree sketch. <strong>7.5yo:</strong> compares and writes. <strong>4yo:</strong> presses and rubs.</p></div>
+<div class="nature-card"><span class="emoji">🐾</span><h4>Animal Track Page</h4><p>Lay paper over a track, rub with charcoal, measure and label. <strong>7.5yo:</strong> measures and identifies. <strong>4yo:</strong> rubs the track.</p></div>
+<div class="nature-card"><span class="emoji">🎨</span><h4>Tea-Stained Nature Page</h4><p>Paint with tea, sketch a winter plant on top. <strong>7.5yo:</strong> sketches the plant. <strong>4yo:</strong> paints the tea background.</p></div>
+<div class="nature-card"><span class="emoji">🐦</span><h4>Bird Count Collage</h4><p>Tally birds at the feeder, collage with seeds and a feather. <strong>7.5yo:</strong> keeps the tally. <strong>4yo:</strong> glues the seeds.</p></div>
+<div class="nature-card"><span class="emoji">🌌</span><h4>Winter Sky Diary</h4><p>Watercolor the sky, tape in a moon clipping. <strong>Both:</strong> paint and observe together.</p></div>
+<div class="nature-card"><span class="emoji">🔥</span><h4>Firelight Story Page</h4><p>Charcoal story page, illustrated by the kids. <strong>7.5yo:</strong> writes. <strong>4yo:</strong> illustrates.</p></div>
+</div>
+
+<h3>🌱 Spring Prompts</h3>
+<div class="nature-grid">
+<div class="nature-card"><span class="emoji">🌸</span><h4>Bloom Timeline</h4><p>Press a flower weekly, collage into a timeline strip. <strong>7.5yo:</strong> dates and labels. <strong>4yo:</strong> presses and glues.</p></div>
+<div class="nature-card"><span class="emoji">🐛</span><h4>Bug Impression & Sketch</h4><p>Crayon rubbing of a cicada shell, sketch the bug. <strong>7.5yo:</strong> sketches and labels. <strong>4yo:</strong> does the rubbing.</p></div>
+<div class="nature-card"><span class="emoji">🌱</span><h4>Sprout in a Jar</h4><p>Tape in the bean, sketch roots daily, then press the sprout. <strong>7.5yo:</strong> measures and draws. <strong>4yo:</strong> waters and watches.</p></div>
+<div class="nature-card"><span class="emoji">🐝</span><h4>Pollinator Collage</h4><p>Tally bees and butterflies, collage with flower petals. <strong>7.5yo:</strong> keeps the tally. <strong>4yo:</strong> glues petals.</p></div>
+<div class="nature-card"><span class="emoji">🌧️</span><h4>Mud & Rain Page</h4><p>Press paper into mud, write a rain poem in the margin. <strong>7.5yo:</strong> writes the poem. <strong>4yo:</strong> makes the mud print.</p></div>
+<div class="nature-card"><span class="emoji">🪺</span><h4>Nest Sketch & Materials</h4><p>Sketch a nest, glue similar materials nearby. <strong>7.5yo:</strong> sketches. <strong>4yo:</strong> collects materials.</p></div>
+<div class="nature-card"><span class="emoji">🥬</span><h4>Seed Packet Garden</h4><p>Glue empty seed packets, sketch what grew from each. <strong>7.5yo:</strong> draws what grew. <strong>4yo:</strong> glues the packets.</p></div>
+<div class="nature-card"><span class="emoji">🐸</span><h4>First Frog Page</h4><p>Press a pond leaf, sketch the frog, note the sound. <strong>7.5yo:</strong> sketches and writes. <strong>4yo:</strong> presses the leaf.</p></div>
+</div>
+
+<h3>☀️ Summer Prompts</h3>
+<div class="nature-grid">
+<div class="nature-card"><span class="emoji">☀️</span><h4>Sun Print Nature Page</h4><p>Leaves on dark paper in the sun, label each one. <strong>7.5yo:</strong> labels. <strong>4yo:</strong> arranges the leaves.</p></div>
+<div class="nature-card"><span class="emoji">🌊</span><h4>Creek Collage</h4><p>Pebbles, shells, creek watercolor, sketch the critters. <strong>Both:</strong> collect and arrange together.</p></div>
+<div class="nature-card"><span class="emoji">🌻</span><h4>Sunflower Growth Journal</h4><p>Press petals, measure and sketch weekly. <strong>7.5yo:</strong> measures and records. <strong>4yo:</strong> presses petals.</p></div>
+<div class="nature-card"><span class="emoji">🫐</span><h4>Berry Stain Painting</h4><p>Paint with crushed berries, sketch the plant. <strong>7.5yo:</strong> sketches the plant. <strong>4yo:</strong> paints with berries.</p></div>
+<div class="nature-card"><span class="emoji">⭐</span><h4>Night Sky Page</h4><p>Draw constellations, tape in a moon-phase clipping. <strong>7.5yo:</strong> draws constellations. <strong>4yo:</strong> tapes the clipping.</p></div>
+<div class="nature-card"><span class="emoji">🦋</span><h4>Butterfly Life Cycle</h4><p>Press a found wing, sketch each stage. <strong>7.5yo:</strong> labels stages. <strong>4yo:</strong> draws the butterfly.</p></div>
+<div class="nature-card"><span class="emoji">🌼</span><h4>Flower Dissection</h4><p>Glue parts of a flower, label each one. <strong>7.5yo:</strong> dissects and labels. <strong>4yo:</strong> glues the parts.</p></div>
+<div class="nature-card"><span class="emoji">👂</span><h4>Summer Sound Map</h4><p>Map what you hear in each direction, collage with found textures. <strong>7.5yo:</strong> draws the map. <strong>4yo:</strong> adds textures.</p></div>
+</div>
+
+<div class="section" style="background: #f0e8f5; border-left: 4px solid #9b7cbf; padding: 15px; border-radius: 0 8px 8px 0; margin-top: 15px;">
+<h3>📋 Supply Bin</h3>
+<p><strong>Papers:</strong> Cardstock, old book pages, wax paper, watercolor paper, scrapbook paper</p>
+<p><strong>Adhesives:</strong> Glue stick, double-sided tape, washi tape, mod podge</p>
+<p><strong>Nature Pressing:</strong> Flower press or heavy books + wax paper</p>
+<p><strong>Rubbings & Prints:</strong> Crayons, charcoal, watercolors, celery ends, leaves</p>
+<p><strong>Tools:</strong> Scissors, hole punch, twine, rubber bands, envelopes</p>
+<p><strong>Found Objects:</strong> Feathers, pressed flowers, seeds, leaves, bark, shells, pebbles</p>
+<button class="save-btn" onclick="printSupplyChecklist()" style="background: #6b4c8a; margin-top: 10px;">🖨️ Print Supply Checklist</button>
+</div>
+
+<div class="section" style="background: #f5ede0; border-radius: 12px; padding: 20px; margin-top: 15px;">
+<h3>💡 Easy Ways to Start</h3>
+<ul>
+<li>Each kid can have their own journal — 7.5yo writes and sketches, 4yo collages and presses, both are valid</li>
+<li>Start with one prompt per week, not all at once</li>
+<li>Keep the supply bin stocked and accessible</li>
+<li>No wrong way to do it — the process is the learning</li>
+<li>Take photos for memory keeping</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="tab-content" id="tab-junk-journal">
+<div class="section">
+<h2>📓 Junk Journaling</h2>
+<p>The creative, messy, tactile side of the hybrid journal. Collect, collage, and create beautiful pages from scraps.</p>
+
+<h3>Junk Journal Supply Bin</h3>
+<ul>
+<li><strong>Papers:</strong> Cardstock, old book pages, wax paper, watercolor paper, scrapbook paper, sheet music</li>
+<li><strong>Adhesives:</strong> Glue stick, double-sided tape, washi tape, mod podge</li>
+<li><strong>Cutting Tools:</strong> Scissors, craft knife, decorative edge scissors</li>
+<li><strong>Collage Materials:</strong> Magazines, junk mail, wrapping paper, fabric scraps, lace, buttons</li>
+<li><strong>Nature Pressing:</strong> Flower press or heavy books + wax paper</li>
+<li><strong>Rubbings & Prints:</strong> Crayons, charcoal, watercolors, celery ends, leaves, bubble wrap</li>
+<li><strong>Color:</strong> Watercolor set, acrylic paint, tea bags (for staining), food coloring</li>
+<li><strong>Embellishments:</strong> Stickers, stamps, ribbons, twine, beads</li>
+<li><strong>Reference:</strong> Field guide, nature books</li>
+</ul>
+
+<h3>Easy Ways to Start (When You Feel Stuck)</h3>
+<ul>
+<li>Start with one page, not a whole journal</li>
+<li>Each kid can have their own journal — 7.5yo writes and sketches, 4yo collages and presses</li>
+<li>There is no wrong way — the process IS the learning</li>
+<li>Keep the supply bin stocked and accessible</li>
+<li>Take photos of finished pages</li>
+</ul>
+
+<h3>Make the Journal</h3>
+<p>Fold scrap paper into signatures, stitch the spine, cover with cardboard and fabric. A book you made yourself! <strong>7.5yo:</strong> can help stitch. <strong>4yo:</strong> can choose papers and decorate the cover.</p>
+
+<h3>Texture & Sensory Pages</h3>
+<p>Fabric scraps, burlap, sandpaper, bubble wrap prints, pockets for treasures. <strong>Both:</strong> explore different textures and glue them in.</p>
+
+<h3>Pattern & Print Pages</h3>
+<p>Stamp with celery ends, leaves, bubble wrap. Layer on old book pages. <strong>7.5yo:</strong> creates patterns. <strong>4yo:</strong> stamps and prints.</p>
+</div>
+</div>
+
+<div class="tab-content" id="tab-sourdough">
+<div class="section">
+<h2>🍞 Sourdough With Kids</h2>
+<p>Sourdough is perfect for homeschooling — it's science, math, and life skills all in one. And kids LOVE it.</p>
+
+<div class="nature-grid">
+<div class="nature-card"><span class="emoji">🥄</span><h4>Feeding the Starter</h4><p>What they're doing: Scooping flour, pouring water, stirring. What they're seeing: It bubbles and grows. What they're learning: Living things need food, measurement, patience. <strong>7.5yo:</strong> measures precisely. <strong>4yo:</strong> scoops and stirs.</p></div>
+<div class="nature-card"><span class="emoji">📈</span><h4>Watching It Rise</h4><p>What they're doing: Mark the jar with a rubber band before and after feeding. What they're seeing: It doubles in size. What they're learning: Yeast, fermentation, cause-and-effect. <strong>7.5yo:</strong> records the time. <strong>4yo:</strong> places the rubber band.</p></div>
+<div class="nature-card"><span class="emoji">👐</span><h4>Stretch & Folds</h4><p>What they're doing: They poke the dough and feel it change from sticky to stretchy. What they're seeing: Texture transformation. What they're learning: Texture, strength, and transformation — science they can touch. <strong>7.5yo:</strong> does the folds. <strong>4yo:</strong> pokes and feels.</p></div>
+<div class="nature-card"><span class="emoji">🍞</span><h4>Shaping the Loaf</h4><p>What they're doing: Little hands shape and score the dough. What they're seeing: It goes from blob to loaf. What they're learning: Fine motor skills, pride in making something real, and that flour + water + time = bread. <strong>7.5yo:</strong> scores the loaf. <strong>4yo:</strong> shapes a mini loaf.</p></div>
+<div class="nature-card"><span class="emoji">🥖</span><h4>Tasting & Talking</h4><p>What they're doing: Break bread together and talk about how it changed. What they're seeing: The reward of patience. What they're learning: The story of how living things make our food. <strong>Both:</strong> taste and discuss together.</p></div>
+</div>
+
+<div class="section" style="background: #f0e8f5; border-left: 4px solid #9b7cbf; padding: 15px; border-radius: 0 8px 8px 0; margin-top: 15px;">
+<h3>🕐 Sourdough Day Timeline</h3>
+<ul>
+<li><strong>7 AM:</strong> Feed starter (kids help scoop + stir)</li>
+<li><strong>9 AM:</strong> Mix dough (kids help measure flour + water)</li>
+<li><strong>9:30 AM:</strong> First stretch & fold (kids poke the dough)</li>
+<li><strong>10 AM–2 PM:</strong> Bulk ferment with folds every 30 min (kids check on it)</li>
+<li><strong>2 PM:</strong> Shape the loaf (kids shape their own mini)</li>
+<li><strong>2:30 PM:</strong> Cold proof in fridge overnight</li>
+<li><strong>8 PM or next morning:</strong> Bake! (preheat oven, score, bake 20-25 min at 450°F)</li>
+<li><strong>Cool & Enjoy:</strong> Break bread together and talk about the process</li>
+</ul>
+</div>
+
+<div class="section" style="background: #f5ede0; border-radius: 12px; padding: 20px; margin-top: 15px;">
+<h3>💡 Tips for Baking With Kids</h3>
+<ul>
+<li>Use a digital scale for math practice — 7.5yo can read the numbers</li>
+<li>Let them taste the starter (safely) — sour = healthy!</li>
+<li>Keep a "discard jar" in the fridge for easy pancakes and crackers</li>
+<li>Embrace the mess — flour on the floor is part of the learning</li>
+<li>Take photos of their bread for their nature junk journal</li>
+<li>4yo can have a small piece of dough to shape while you work on the real loaf</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="tab-content" id="tab-whimsical">
+<div class="section">
+<h2>✨ Whimsical Ideas</h2>
+<p>Magical, playful, wonder-filled ideas for your homeschool days. No curriculum needed — just imagination, nature, and a little mischief.</p>
+<div class="nature-grid">
+<div class="nature-card"><span class="emoji">🧚</span><h4>Fairy Mail</h4><p>Write tiny letters from garden fairies. Leave them in flower pots. Kids write back. Secret pen pals!</p></div>
+<div class="nature-card"><span class="emoji">🌙</span><h4>Moon Milk</h4><p>Warm milk with natural colors on full moon nights. A ritual for moon watching.</p></div>
+<div class="nature-card"><span class="emoji">💃</span><h4>Shadow Tracing</h4><p>Trace your shadow with chalk at 9am, noon, and 3pm. Body science that feels like magic.</p></div>
+<div class="nature-card"><span class="emoji">🌺</span><h4>Nature Mandalas</h4><p>Arrange petals, pebbles, twigs in spirals. Photograph them. Leave them for the wind.</p></div>
+<div class="nature-card"><span class="emoji">🪨</span><h4>Story Stones</h4><p>Paint stones with characters and objects. Pull them from a bag and tell a story.</p></div>
+<div class="nature-card"><span class="emoji">🪄</span><h4>Magic Wands</h4><p>Find the perfect stick. Strip bark, decorate with wire and beads. Every wizard needs one.</p></div>
+<div class="nature-card"><span class="emoji">🍄</span><h4>Fairy Houses</h4><p>Bark walls, moss roofs, acorn dishes. Build them at the base of trees. Check for visitors.</p></div>
+<div class="nature-card"><span class="emoji">☁️</span><h4>Cloud Stories</h4><p>Lie on your backs and tell stories about the cloud shapes. What happens next?</p></div>
+<div class="nature-card"><span class="emoji">⚗️</span><h4>Kitchen Potions</h4><p>Flour, water, food coloring, vinegar, baking soda. Safe messy chemistry = potions and spells.</p></div>
+<div class="nature-card"><span class="emoji">🏰</span><h4>Fort Reading Nooks</h4><p>Blankets, clothespins, string lights, pillows. Build it weekly. Read inside it.</p></div>
+<div class="nature-card"><span class="emoji">🗺️</span><h4>Treasure Maps</h4><p>Tea-stain paper, burn the edges, draw a map of your yard. Hide treasures. X marks the spot.</p></div>
+<div class="nature-card"><span class="emoji">⭐</span><h4>Star Wishes</h4><p>Write wishes on paper. Hold them up to the stars on a clear night. Tuck them in a jar.</p></div>
+<div class="nature-card"><span class="emoji">🎨</span><h4>Mud Pies & Mud Paint</h4><p>Make mud pies. Paint with mud on paper. The mess is the learning.</p></div>
+<div class="nature-card"><span class="emoji">🌈</span><h4>Rainbow Hunts</h4><p>After rain, hunt for rainbows. Then find one thing in every color in your yard.</p></div>
+<div class="nature-card"><span class="emoji">🍃</span><h4>Wish Boats</h4><p>Leaf boats with a tiny candle. Float them down a creek at dusk. Make a wish.</p></div>
+<div class="nature-card"><span class="emoji">🫖</span><h4>Fairy Tea Parties</h4><p>Real tea, tiny sandwiches, little cookies. Dress up. Use the good teacups.</p></div>
+<div class="nature-card"><span class="emoji">📔</span><h4>Moon Journal</h4><p>Draw the moon every night for a month. Watch it change. Name the phases.</p></div>
+<div class="nature-card"><span class="emoji">🔮</span><h4>Crystal Garden</h4><p>Grow salt or borax crystals on pipe cleaners. Hang them in windows. Watch them sparkle.</p></div>
+<div class="nature-card"><span class="emoji">🌻</span><h4>Sunflower Fort</h4><p>Plant sunflowers in a circle. They become the walls of a fort. Read inside it when they bloom.</p></div>
+<div class="nature-card"><span class="emoji">🕯️</span><h4>Candlelight Storytime</h4><p>Dark afternoons, candles (or LED ones), blanket fort, read by candlelight. Hygge homeschool.</p></div>
+</div>
+<div class="section" style="background: #f0e8f5; border-left: 4px solid #9b7cbf; padding: 15px; border-radius: 0 8px 8px 0; margin-top: 15px;">
+<h3>✨ Seasonal Whimsy</h3>
+<ul>
+<li><strong>Fall:</strong> Leaf crowns, acorn cap boats, pumpkin patch picnics, bonfire stories, apple tasting parties</li>
+<li><strong>Winter:</strong> Paper snowflakes, bird gift garlands, ice lanterns, solstice feast</li>
+<li><strong>Spring:</strong> Fairy garden planting, puddle jumping, first flower crown, butterfly welcome party</li>
+<li><strong>Summer:</strong> Star gazing picnics, creek dam building, firefly catching, backyard campout</li>
+</ul>
+</div>
+<div class="section" style="background: #f5ede0; border-radius: 12px; padding: 20px; margin-top: 15px;">
+<h3>💡 Whimsy Rules</h3>
+<ul>
+<li>If it makes you smile, it counts as learning</li>
+<li>The mess is the memory</li>
+<li>Pick one a week — you don't have to do them all</li>
+<li>7.5yo can lead the 4yo in most of these</li>
+<li>Take photos for the nature junk journal</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="tab-content" id="tab-chores">
+<div class="section">
+    <h2>Getting Kids to Clean Up Toys — No Bribes, No Rewards</h2>
+    <p>Raising kids who tidy up because it's part of life, not because they get a treat. Here's how to build that habit gently.</p>
+
+    <div style="background: #f3e5f5; border-radius: 10px; padding: 18px; margin: 15px 0; border-left: 4px solid #9C27B0;">
+      <h3 style="color: #6A1B9A; margin-bottom: 10px;">🌱 Set the Foundation</h3>
+      <ul>
+        <li><strong>Make it normal.</strong> Cleaning up is just what we do before we move on. Not a punishment, not a special event. Like brushing teeth — it's just part of the routine.</li>
+        <li><strong>Start young.</strong> Even toddlers can put blocks in a bin. Don't wait until they're "old enough" — the habit starts now.</li>
+        <li><strong>Model it yourself.</strong> Narrate your own tidying out loud: "I'm putting my book away so the table's ready for snack time." They copy what they see.</li>
+        <li><strong>Keep expectations age-appropriate.</strong> A 3-year-old can put stuffed animals in a basket. A 5-year-old can sort toys by type. Don't expect perfection — expect effort.</li>
+      </ul>
+    </div>
+
+    <div style="background: #f3e5f5; border-radius: 10px; padding: 18px; margin: 15px 0; border-left: 4px solid #9C27B0;">
+      <h3 style="color: #6A1B9A; margin-bottom: 10px;">🎵 Make It Fun (Not a Bribe)</h3>
+      <ul>
+        <li><strong>Put on a cleanup song.</strong> "Tidy Up" songs on YouTube or Spotify. When the song's on, we clean. When it's over, we're done. It's a timer, not a reward.</li>
+        <li><strong>Beat the timer.</strong> Set a 5-minute timer. "Can we get all the blocks away before it goes off?" It's a game, not a prize — the fun is the challenge itself.</li>
+        <li><strong>Tell a story.</strong> "The dump truck needs to deliver these blocks to the bin!" or "The animals are going home to their barn." Imagination makes it play, not work.</li>
+        <li><strong>Clean up together.</strong> "Let's clean up as a team!" Side by side, not commands from across the room. Connection beats compliance.</li>
+        <li><strong>Make it physical.</strong> "Can you hop like a bunny while you put that away?" "Let's see if you can balance that block on your head all the way to the bin." Kids love to move.</li>
+      </ul>
+    </div>
+
+    <div style="background: #f3e5f5; border-radius: 10px; padding: 18px; margin: 15px 0; border-left: 4px solid #9C27B0;">
+      <h3 style="color: #6A1B9A; margin-bottom: 10px;">🏠 Set Up Your Space for Success</h3>
+      <ul>
+        <li><strong>Everything has a home.</strong> Use bins, baskets, or shelves with labels (picture labels for pre-readers). When kids know where things go, cleanup is easier.</li>
+        <li><strong>Fewer toys out at once.</strong> Rotate toys. Keep half packed away. Less to clean up, more novelty when they come back out.</li>
+        <li><strong>Open shelving, not deep bins.</strong> If they can see it, they can put it back. Deep bins become dumping grounds.</li>
+        <li><strong>Child-height storage.</strong> If they need help reaching the shelf, they can't clean up independently. Keep it at their level.</li>
+      </ul>
+    </div>
+
+    <div style="background: #f3e5f5; border-radius: 10px; padding: 18px; margin: 15px 0; border-left: 4px solid #9C27B0;">
+      <h3 style="color: #6A1B9A; margin-bottom: 10px;">💡 Use Routines, Not Rewards</h3>
+      <ul>
+        <li><strong>Before-meal cleanup.</strong> "We clean up before we eat." It's just the rhythm of the day, not a negotiation.</li>
+        <li><strong>Before-outing cleanup.</strong> "We tidy up before we head outside." The next activity is the natural transition, not a prize.</li>
+        <li><strong>One-thing-at-a-time rule.</strong> Before getting out a new toy or activity, the previous one gets put away. Prevents the overwhelming pile-up.</li>
+        <li><strong>"When/then" instead of "if/then."</strong> Say "When the blocks are away, then it's story time" — not "If you clean up, you can watch a show." The first is routine. The second is a bribe. Same outcome, different message entirely.</li>
+      </ul>
+    </div>
+
+    <div style="background: #f3e5f5; border-radius: 10px; padding: 18px; margin: 15px 0; border-left: 4px solid #9C27B0;">
+      <h3 style="color: #6A1B9A; margin-bottom: 10px;">❤️ Shift the Mindset</h3>
+      <ul>
+        <li><strong>Use "we" not "you."</strong> "Let's clean up our toys" builds team spirit. "Clean up your toys" feels like a demand. Tiny word, big difference.</li>
+        <li><strong>Acknowledge the effort, not the result.</strong> "You worked hard putting those blocks away!" instead of "Good job!" or "Here's a sticker." They learn to feel proud of contributing.</li>
+        <li><strong>Talk about caring for things.</strong> "We put our books away so they don't get torn. We take care of our things." Values, not transactions.</li>
+        <li><strong>Let them see the result.</strong> "Look how nice the room looks now! Doesn't that feel good?" Let them feel the satisfaction of a clean space — that feeling becomes its own motivation.</li>
+        <li><strong>Don't redo their work.</strong> If the blocks are in the bin but not sorted perfectly, leave it. Redoing tells them their effort wasn't good enough.</li>
+      </ul>
+    </div>
+
+    <div style="background: #f3e5f5; border-radius: 10px; padding: 18px; margin: 15px 0; border-left: 4px solid #9C27B0;">
+      <h3 style="color: #6A1B9A; margin-bottom: 10px;">😅 When It's Hard (Because It Will Be)</h3>
+      <ul>
+        <li><strong>Don't make it a battle.</strong> If they resist, drop the power struggle. "I see you're not ready to clean up. I'll start, and you can join when you're ready." Often they'll join in within a minute.</li>
+        <li><strong>Break it into tiny steps.</strong> "Can you just put away the red blocks?" Then the blue. Overwhelm is real for little kids.</li>
+        <li><strong>Accept "good enough."</strong> A room that's 70% clean is a win. Don't chase perfection. The habit matters more than the spotless floor.</li>
+        <li><strong>Some days they just won't. That's okay.</strong> Do it yourself and say "I'm cleaning up so our home is cozy. You can help next time." No guilt, no lectures. Tomorrow's another day.</li>
+        <li><strong>Avoid the trap of "If I just reward them..."</strong> Research shows rewards actually reduce intrinsic motivation over time. The goal is kids who clean up because it's what we do — not because they're getting something. Bribes work short-term and backfire long-term.</li>
+      </ul>
+    </div>
+
+    <div class="encouragement">
+      <p style="font-style: italic; color: #2E7D32; margin-bottom: 0;">The goal isn't a spotless house. It's raising kids who see cleaning up as a normal part of life — not a transaction. It takes time. It takes patience. Some days will be messy, literally and figuratively. But every small habit you build now is a gift to their future selves. You're not just cleaning up toys. You're teaching care, responsibility, and contribution. That's worth more than any sticker chart. 💛</p>
+    </div>
+  </div>
+
+    <!-- PRINTABLE CLEANUP CHECKLIST -->
+    <div class="cleanup-checklist-wrap">
+      <button class="cleanup-print-btn" onclick="window.print()">🖨️ Print This Checklist</button>
+      <h3>🧹 Clean Up Without Bribes — Fridge Checklist</h3>
+      <p class="cleanup-checklist-sub">Simple habits and phrases to help kids tidy up naturally</p>
+
+      <div class="cleanup-checklist-section">
+        <h4>Daily Habits</h4>
+        <label><input type="checkbox"> Everything has a home — label bins with words or pictures</label>
+        <label><input type="checkbox"> Toy rotation — keep some packed away, swap monthly</label>
+        <label><input type="checkbox"> One thing out before another comes out</label>
+        <label><input type="checkbox"> Cleanup before meals and before outings</label>
+        <label><input type="checkbox"> Clean together — model it, don't just instruct</label>
+        <label><input type="checkbox"> Start young — even toddlers can put blocks in a bin</label>
+      </div>
+
+      <div class="cleanup-checklist-section">
+        <h4>Phrases That Work</h4>
+        <label><input type="checkbox"> "When the toys are put away, then we can go outside"</label>
+        <label><input type="checkbox"> "I'm cleaning up so our home is cozy — you can join when you're ready"</label>
+        <label><input type="checkbox"> "Can you just put away the red blocks?"</label>
+        <label><input type="checkbox"> "We take care of our things"</label>
+        <label><input type="checkbox"> "Thank you for helping — that made a difference"</label>
+      </div>
+
+      <div class="cleanup-checklist-section">
+        <h4>Make It Fun</h4>
+        <label><input type="checkbox"> Put on a cleanup song — when it ends, we're done</label>
+        <label><input type="checkbox"> Beat the timer — can we finish before the sand runs out?</label>
+        <label><input type="checkbox"> Tell a story while picking up</label>
+        <label><input type="checkbox"> Make it physical — "Can you hop while you put that away?"</label>
+      </div>
+
+      <div class="cleanup-checklist-section">
+        <h4>When It's Hard</h4>
+        <label><input type="checkbox"> Drop the power struggle — "I'll start, you can join"</label>
+        <label><input type="checkbox"> Break it into tiny steps — one color, one category at a time</label>
+        <label><input type="checkbox"> Accept "good enough" — 70% clean is a win</label>
+        <label><input type="checkbox"> Some days they just won't — that's okay. Tomorrow's another day</label>
+        <label><input type="checkbox"> No bribes — research shows they backfire long-term</label>
+      </div>
+
+      <div class="cleanup-checklist-reminder">
+        The goal isn't a spotless house. It's raising kids who see cleaning up as part of life. 💛
+      </div>
+    </div>
+
+
+  <!-- ENCOURAGEMENT -->
+  
+</div>
+
+<div class="tab-content" id="tab-home-life">
+<div class="section">
+<h2>🏡 Home Life</h2>
+<p>Simple snacks, meal ideas, and the practical rhythm of feeding everyone while homeschooling.</p>
+
+<h3>Simple Healthy Snacks</h3>
+<ul>
+<li>Apple slices + peanut butter</li>
+<li>Yogurt + honey + granola</li>
+<li>Cheese + crackers + grapes</li>
+<li>Hummus + carrot sticks + pita</li>
+<li>Hard-boiled eggs</li>
+<li>Smoothies (let kids help blend)</li>
+<li>Trail mix (kids make their own mix)</li>
+<li>Banana "ice cream" (frozen bananas blended)</li>
+<li>Sourdough toast with butter + jam</li>
+<li>Cucumber boats with cream cheese</li>
+</ul>
+
+<h3>Easy Weekly Meal Ideas</h3>
+<ul>
+<li><strong>Monday:</strong> Pasta + simple sauce (let kids stir)</li>
+<li><strong>Tuesday:</strong> Tacos (kids assemble their own)</li>
+<li><strong>Wednesday:</strong> Sheet pan chicken + veggies</li>
+<li><strong>Thursday:</strong> Breakfast for dinner (eggs, pancakes, bacon)</li>
+<li><strong>Friday:</strong> Pizza night (homemade or store-bought, kids top them)</li>
+<li><strong>Weekend:</strong> Leftovers or simple soup + bread</li>
+</ul>
+</div>
+</div>
+
+<div class="tab-content" id="tab-seasons">
+<div class="section">
+<h2>🍂 Seasons</h2>
+<p>Seasonal activities and traditions to weave through your homeschool year.</p>
+
+<h3>🍂 Fall</h3>
+<ul>
+<li>Apple picking + apple tasting party</li>
+<li>Leaf collection + pressing</li>
+<li>Pumpkin patch visit</li>
+<li>Acorn cap boats in puddles</li>
+<li>Bonfire stories + s'mores</li>
+<li>Leaf crown making</li>
+</ul>
+
+<h3>❄️ Winter</h3>
+<ul>
+<li>Paper snowflakes on windows</li>
+<li>Bird gift garlands (cranberries + popcorn)</li>
+<li>Ice lanterns (freeze water in balloons)</li>
+<li>Solstice feast with candles</li>
+<li>Bird watching from inside</li>
+<li>Cozy blanket fort reading</li>
+</ul>
+
+<h3>🌱 Spring</h3>
+<ul>
+<li>Fairy garden planting</li>
+<li>Puddle jumping in rain boots</li>
+<li>First flower crown</li>
+<li>Butterfly welcome party</li>
+<li>Seed starting in egg cartons</li>
+<li>Creek walks + tadpole spotting</li>
+</ul>
+
+<h3>☀️ Summer</h3>
+<ul>
+<li>Star gazing picnics</li>
+<li>Creek dam building</li>
+<li>Firefly catching (and releasing)</li>
+<li>Backyard campout</li>
+<li>Sunflower fort (plant in spring, bloom in summer)</li>
+<li>Watermelon + sprinkler days</li>
+</ul>
+</div>
+</div>
+
+<div class="tab-content" id="tab-records">
+  <!-- CHECKLISTS -->
+  <div class="section checklists-section">
+    <h2>Printable Daily Checklists</h2>
+    <p class="print-note no-print">To print just the checklists: scroll down to see both, then use your browser's print option. They'll print side by side on one landscape page.</p>
+
+    <div class="checklists-container">
+      <!-- OLDER KID -->
+      <div class="checklist older">
+        <h3>My School Checklist</h3>
+        <div class="ck-subtitle">7.5 year old</div>
+        <div class="checklist-days">
+          <div class="day-box">Mon</div>
+          <div class="day-box">Tue</div>
+          <div class="day-box">Wed</div>
+          <div class="day-box">Thu</div>
+        </div>
+
+        <div class="checklist-section-title">Morning</div>
+        <ul>
+          <li><div class="ck-box"></div> Math &mdash; 1 lesson</li>
+          <li><div class="ck-box"></div> Explode the Code &mdash; 2-3 pages</li>
+          <li><div class="ck-box"></div> Spelling &mdash; 1 section</li>
+        </ul>
+
+        <div class="checklist-section-title">Afternoon</div>
+        <ul>
+          <li><div class="ck-box"></div> Grammar &mdash; 1 page</li>
+          <li><div class="ck-box"></div> Handwriting &mdash; 1 page</li>
+          <li><div class="ck-box"></div> History &mdash; audiobook + activity page</li>
+          <li><div class="ck-box"></div> Science &mdash; 1 page</li>
+        </ul>
+
+        <div class="hidden-learning-box">
+          <div class="hidden-learning-box-title">Hidden Learning Today</div>
+          <div class="hidden-learning-note">Didn't get to the checklist? That's okay! Learning happens everywhere. Write down what you did instead &mdash; cooking, nature walk, audiobook, board games, building, helping around the house. It all counts.</div>
+          <div class="hidden-learning-line"></div>
+          <div class="hidden-learning-line"></div>
+          <div class="hidden-learning-line"></div>
+        </div>
+
+        <div class="checklist-footer">Name: ____________ &nbsp; Week of: ____________</div>
+      </div>
+
+      <!-- YOUNGER KID -->
+      <div class="checklist younger">
+        <h3>My Fun Checklist</h3>
+        <div class="ck-subtitle">4 year old</div>
+        <div class="checklist-days">
+          <div class="day-box">Mon</div>
+          <div class="day-box">Tue</div>
+          <div class="day-box">Wed</div>
+          <div class="day-box">Thu</div>
+        </div>
+
+        <div class="checklist-section-title">Morning</div>
+        <ul>
+          <li><div class="ck-box"></div> Khan Academy Kids (tablet time!)</li>
+          <li><div class="ck-box"></div> Activity with mom</li>
+        </ul>
+
+        <div class="checklist-section-title">Afternoon</div>
+        <ul>
+          <li><div class="ck-box"></div> Starfall or PBS Kids</li>
+          <li><div class="ck-box"></div> Story time with mom</li>
+          <li><div class="ck-box"></div> Listen to history audiobook with big brother</li>
+        </ul>
+
+        <div class="hidden-learning-box">
+          <div class="hidden-learning-box-title">Hidden Learning Today</div>
+          <div class="hidden-learning-note">Some days are just about playing and being together. That IS learning! Write down what you did &mdash; sorting laundry, helping cook, building, drawing, going for a walk, or anything else fun.</div>
+          <div class="hidden-learning-line"></div>
+          <div class="hidden-learning-line"></div>
+          <div class="hidden-learning-line"></div>
+        </div>
+
+        <div class="checklist-footer">Name: ____________ &nbsp; Week of: ____________</div>
+      </div>
+    </div>
+
+    <p class="checklist-footer no-print" style="margin-top: 15px; font-size: 13px;">Works on phone too! Checklists stack vertically on smaller screens.</p>
+  </div>
+
+</div>
+</body>
+</html>
+
+</div>
+
+</div>
+
+<div class="tab-content" id="tab-tough-questions">
+<div class="section">
+<h2>💬 Handling Tough Homeschool Questions</h2>
+<p>Scripts and mindset for when family, friends, and strangers question your homeschool choice. Stay warm, stay brief, stay confident.</p>
+<div class="floral-divider">❧ ❧ ❧</div>
+<h3>When Family Asks</h3>
+<div class="script-card"><div class="question">"What about socialization?"</div><div class="answer">"They're socializing right now — with real people of all ages, not just same-age peers. We do co-ops, park days, library programs, and church."</div></div>
+<div class="script-card"><div class="question">"Are you qualified to teach?"</div><div class="answer">"I'm not replicating a classroom. I'm facilitating learning. The curriculum does the teaching — I guide, support, and adapt."</div></div>
+<div class="script-card"><div class="question">"What about high school? College?"</div><div class="answer">"We'll cross that bridge when we get there. Homeschoolers get into colleges all the time — many colleges actively recruit them."</div></div>
+<div class="script-card"><div class="question">"Don't they need school to be ready for the real world?"</div><div class="answer">"This IS the real world. They're in it every day — helping with meals, managing time, interacting with all ages."</div></div>
+<div class="script-card"><div class="question">"How do you know they're learning?"</div><div class="answer">"I watch them learn every day. I see the lightbulb moments. No report card can show what I see."</div></div>
+<div class="script-card"><div class="question">"What about prom? Sports? Graduation?"</div><div class="answer">"Homeschool groups do all of those! Proms, sports leagues, graduations. The homeschool community has grown so much."</div></div>
+<div class="floral-divider">❧ ❧ ❧</div>
+<h3>When Outsiders Ask</h3>
+<div class="script-card"><div class="question">Stranger at the park: "Why aren't you in school?"</div><div class="answer">"We homeschool! We have a flexible schedule so we can be here when it's empty."</div></div>
+<div class="script-card"><div class="question">Pediatrician: "What school does your child attend?"</div><div class="answer">"We homeschool. Here are the subjects we cover if you need them for records."</div></div>
+<div class="script-card"><div class="question">Other parents: "Don't you want a break?"</div><div class="answer">"I get breaks — nap time, quiet time, weekends. And honestly, I'd rather be with them. This season is short."</div></div>
+<div class="script-card"><div class="question">Church or community: "How will they make friends?"</div><div class="answer">"Same way adults do — shared activities, shared interests, neighbors. Kids don't need a classroom to make friends."</div></div>
+<div class="floral-divider">❧ ❧ ❧</div>
+<h3>Your Mindset Reminders</h3>
+<div class="tip"><div class="tip-title">You don't owe anyone a full explanation.</div>"We love what we're doing and it works for our family" is a complete answer.</div>
+<div class="tip"><div class="tip-title">Confidence comes from knowing your why.</div>Write it down. Come back to it when you feel shaky.</div>
+<div class="tip"><div class="tip-title">You can be warm and brief.</div>You don't have to defend or convince. A smile and a short answer is enough.</div>
+<div class="tip"><div class="tip-title">Their questions are about THEIR fear, not your failure.</div>Most people ask because they can't imagine it — not because you're doing it wrong.</div>
+<div class="section" style="background: rgba(240,230,250,0.5); border-radius: 12px; padding: 20px; margin-top: 15px;">
+<h3>📝 Your Why (Write It Here)</h3>
+<p><em>Edit this and save — come back when you need a confidence boost.</em></p>
+<div style="background: white; border: 1px solid #ccc; border-radius: 8px; padding: 15px; min-height: 100px;" contenteditable="true">We homeschool because...<br><br><br></div>
+</div>
+</div>
+</div>
+
+<div class="tab-content" id="tab-owning-it">
+<div class="section">
+<h2>🛡️ Helping Kids Own Their Homeschool Status</h2>
+<p>How to help your kids confidently and proudly answer questions about being homeschooled — without defending, explaining, or shrinking.</p>
+<div class="floral-divider">❧ ❧ ❧</div>
+<h3>Simple Scripts for Kids</h3>
+<p>Practice these at home so they're not caught off guard. Role-play with stuffed animals, at dinner, in the car — make it fun.</p>
+<div class="script-card"><div class="question">When other kids ask: "Why aren't you in school?"</div><div class="answer">"I do school at home! I learn lots of things, just differently. I even do science experiments in my kitchen."</div></div>
+<div class="script-card"><div class="question">When adults ask: "What grade are you in?"</div><div class="answer">"I'm homeschooled, so I work at whatever level I'm at for each subject."</div></div>
+<div class="script-card"><div class="question">When someone says: "You're so lucky!"</div><div class="answer">"I am! I love it. I get to learn with my family and do fun projects."</div></div>
+<div class="script-card"><div class="question">When someone asks: "Do you have any friends?"</div><div class="answer">"Yes! I have friends from co-op, library programs, church, and my neighborhood."</div></div>
+<div class="script-card"><div class="question">When someone asks: "Do you have homework?"</div><div class="answer">"Sort of — I have assignments, but I can do them in my pajamas! And when I'm done, I'm done."</div></div>
+<div class="script-card"><div class="question">When someone asks: "Can you do recess?"</div><div class="answer">"My whole life is recess! I play outside, go to parks, take nature walks, and do fun things all the time."</div></div>
+<div class="floral-divider">❧ ❧ ❧</div>
+<h3>Building Their Confidence</h3>
+<div class="tip"><div class="tip-title">Practice at home</div>Role-play the questions so they're not caught off guard. Make it a game.</div>
+<div class="tip"><div class="tip-title">Teach them they don't have to defend or explain</div>"I homeschool" is enough. They don't owe anyone a full conversation.</div>
+<div class="tip"><div class="tip-title">Help them name what they love</div>When they can say "I love that we do sourdough for science," they speak from authentic joy.</div>
+<div class="tip"><div class="tip-title">Remind them: different is not behind</div>Being homeschooled isn't a lesser path — it's a different one.</div>
+<div class="floral-divider">❧ ❧ ❧</div>
+<h3>When They Feel Unsure</h3>
+<div class="tip"><div class="tip-title">It's okay to say "I don't know"</div>"My parents handle that" is a perfectly fine answer for a kid.</div>
+<div class="tip"><div class="tip-title">It's okay to feel weird sometimes</div>Being different is hard sometimes. Listen, validate, and remind them of the good parts.</div>
+<div class="tip"><div class="tip-title">Coming home and talking is always welcome</div>If someone said something that hurt, they can always bring it to you. Process it together.</div>
+<div class="tip"><div class="tip-title">Their journey is theirs</div>They don't have to be a spokesperson for homeschooling. They just have to be themselves.</div>
+<div class="floral-divider">❧ ❧ ❧</div>
+<h3>Role-Play Scenarios to Practice</h3>
+<div class="script-card"><div class="question">Scenario 1: Park with school-aged kids</div><div class="answer">"What school do you go to?" → "I'm homeschooled! What about you?" (Turn it into a conversation, not a defense)</div></div>
+<div class="script-card"><div class="question">Scenario 2: Family gathering with a curious aunt</div><div class="answer">"Are you learning enough?" → "Yes! I'm learning all kinds of things. Right now I'm studying [favorite topic]."</div></div>
+<div class="script-card"><div class="question">Scenario 3: New friend at church or co-op</div><div class="answer">"How do you do school?" → "I do school at home with my mom. I have a curriculum and everything. It's pretty cool!"</div></div>
+<div class="script-card"><div class="question">Scenario 4: Someone is mean about it</div><div class="answer">"That's not real school!" → Walk away, find a parent. Remind them: mean words are about the other person, not them.</div></div>
+<div class="encouragement">
+<p><strong>A note for you:</strong> Your kids will mirror your energy. If you're confident and matter-of-fact about homeschooling, they will be too. Your quiet confidence is their strongest armor.</p>
+</div>
+</div>
+</div>
+
+</div>
+<script>
+function showTab(tabName) {
+  var contents = document.querySelectorAll('.tab-content');
+  var buttons = document.querySelectorAll('.tab-button');
+  contents.forEach(function(c) { c.classList.remove('active'); });
+  buttons.forEach(function(b) { b.classList.remove('active'); });
+  var tab = document.getElementById('tab-' + tabName);
+  var btn = document.querySelector('[data-tab="' + tabName + '"]');
+  if (tab) tab.classList.add('active');
+  if (btn) btn.classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+function toggleDarkMode() {
+  document.body.classList.toggle('dark-mode');
+  var btn = document.getElementById('dark-btn');
+  if (document.body.classList.contains('dark-mode')) {
+    btn.textContent = '☀️ Light Mode';
+    localStorage.setItem('elora-dark-mode', 'true');
+  } else {
+    btn.textContent = '🌙 Dark Mode';
+    localStorage.setItem('elora-dark-mode', 'false');
+  }
+}
+
+(function() {
+  if (localStorage.getItem('elora-dark-mode') === 'true') {
+    document.body.classList.add('dark-mode');
+    var btn = document.getElementById('dark-btn');
+    if (btn) btn.textContent = '☀️ Light Mode';
+  }
+})();
+
+function printSupplyChecklist() {
+  var supplies = [
+    ['Papers', 'Cardstock'], ['Papers', 'Old book pages'], ['Papers', 'Wax paper'],
+    ['Papers', 'Watercolor paper'], ['Papers', 'Scrapbook paper'], ['Papers', 'Sheet music'],
+    ['Adhesives', 'Glue stick'], ['Adhesives', 'Double-sided tape'], ['Adhesives', 'Washi tape'], ['Adhesives', 'Mod podge'],
+    ['Cutting Tools', 'Scissors'], ['Cutting Tools', 'Craft knife'], ['Cutting Tools', 'Decorative edge scissors'],
+    ['Collage Materials', 'Magazines'], ['Collage Materials', 'Junk mail'], ['Collage Materials', 'Wrapping paper'],
+    ['Collage Materials', 'Fabric scraps'], ['Collage Materials', 'Lace and buttons'],
+    ['Nature Pressing', 'Flower press or heavy books'], ['Nature Pressing', 'Wax paper for pressing'],
+    ['Rubbings & Prints', 'Crayons'], ['Rubbings & Prints', 'Charcoal'], ['Rubbings & Prints', 'Watercolors'], ['Rubbings & Prints', 'Celery ends for stamping'],
+    ['Color', 'Watercolor set'], ['Color', 'Acrylic paint'], ['Color', 'Tea bags for staining'], ['Color', 'Food coloring'],
+    ['Embellishments', 'Stickers'], ['Embellishments', 'Stamps and ink'], ['Embellishments', 'Ribbons and twine'], ['Embellishments', 'Beads'],
+    ['Reference', 'Field guide'], ['Reference', 'Nature books'],
+    ['Found Objects', 'Feathers'], ['Found Objects', 'Pressed flowers'], ['Found Objects', 'Seeds and leaves'], ['Found Objects', 'Bark and shells'], ['Found Objects', 'Pebbles']
+  ];
+  var w = window.open('', '_blank');
+  w.document.write('<html><head><title>Nature Junk Journal Supply Checklist</title><style>');
+  w.document.write('body { font-family: Georgia, serif; max-width: 600px; margin: 30px auto; padding: 20px; color: #333; }');
+  w.document.write('h1 { text-align: center; color: #7c3aed; font-size: 22px; margin-bottom: 5px; }');
+  w.document.write('.subtitle { text-align: center; color: #888; font-size: 14px; margin-bottom: 25px; font-style: italic; }');
+  w.document.write('.category { font-weight: bold; color: #7c3aed; font-size: 15px; margin-top: 18px; margin-bottom: 4px; }');
+  w.document.write('.item { display: flex; align-items: flex-start; margin: 6px 0; padding-left: 10px; }');
+  w.document.write('.checkbox { width: 18px; height: 18px; border: 2px solid #7c3aed; border-radius: 4px; margin-right: 10px; flex-shrink: 0; margin-top: 2px; }');
+  w.document.write('.item-text { font-size: 14px; line-height: 1.5; }');
+  w.document.write('.notes { margin-top: 30px; border-top: 1px dashed #ccc; padding-top: 15px; }');
+  w.document.write('.notes-title { font-weight: bold; color: #7c3aed; font-size: 14px; margin-bottom: 8px; }');
+  w.document.write('.note-line { border-bottom: 1px solid #ddd; height: 24px; margin: 4px 0; }');
+  w.document.write('@media print { body { margin: 20px; } }');
+  w.document.write('</style></head><body>');
+  w.document.write('<h1>Nature Junk Journal Supply Checklist</h1>');
+  w.document.write('<p class="subtitle">Everything you need for a year of nature junk journaling</p>');
+  supplies.forEach(function(s) {
+    w.document.write('<div class="category">' + s[0] + '</div>');
+    w.document.write('<div class="item"><div class="checkbox"></div><div class="item-text">' + s[1] + '</div></div>');
+  });
+  w.document.write('<div class="notes"><div class="notes-title">Notes & Things to Add:</div>');
+  for (var i = 0; i < 4; i++) { w.document.write('<div class="note-line"></div>'); }
+  w.document.write('</div></body></html>');
+  w.document.close();
+  setTimeout(function() { w.print(); }, 300);
+}
+</script>
+<!-- FIELD TRIPS TAB -->
+<div class="tab-content" id="tab-field-trips">
+<div class="section">
+  <h2>🗺️ Field Trips & Local Resources</h2>
+  <p>Texas-specific ideas, local resources, and a tracker for where you've been.</p>
+</div>
+
+<div class="sub-tabs" style="display:flex;flex-wrap:wrap;gap:8px;margin:20px 0;">
+  <button class="sub-tab-btn active" onclick="showFieldSubTab('parks', this)" style="padding:10px 18px;border:1px solid var(--border-color);border-radius:8px;cursor:pointer;font-size:0.95rem;background:var(--accent-purple,#8b5cf6);color:#fff;font-weight:600;">🌿 State Parks</button>
+  <button class="sub-tab-btn" onclick="showFieldSubTab('museums', this)" style="padding:10px 18px;border:1px solid var(--border-color);border-radius:8px;cursor:pointer;font-size:0.95rem;background:transparent;color:var(--text);font-weight:600;">🏛️ Museums</button>
+  <button class="sub-tab-btn" onclick="showFieldSubTab('farms', this)" style="padding:10px 18px;border:1px solid var(--border-color);border-radius:8px;cursor:pointer;font-size:0.95rem;background:transparent;color:var(--text);font-weight:600;">🐄 Farms</button>
+  <button class="sub-tab-btn" onclick="showFieldSubTab('history', this)" style="padding:10px 18px;border:1px solid var(--border-color);border-radius:8px;cursor:pointer;font-size:0.95rem;background:transparent;color:var(--text);font-weight:600;">🤠 History</button>
+  <button class="sub-tab-btn" onclick="showFieldSubTab('zoos', this)" style="padding:10px 18px;border:1px solid var(--border-color);border-radius:8px;cursor:pointer;font-size:0.95rem;background:transparent;color:var(--text);font-weight:600;">🐠 Zoos & Aquariums</button>
+  <button class="sub-tab-btn" onclick="showFieldSubTab('tracker', this)" style="padding:10px 18px;border:1px solid var(--border-color);border-radius:8px;cursor:pointer;font-size:0.95rem;background:transparent;color:var(--text);font-weight:600;">📝 Trip Tracker</button>
+  <button class="sub-tab-btn" onclick="showFieldSubTab('budget', this)" style="padding:10px 18px;border:1px solid var(--border-color);border-radius:8px;cursor:pointer;font-size:0.95rem;background:transparent;color:var(--text);font-weight:600;">💰 Budget Tracker</button>
+</div>
+
+<!-- State Parks -->
+<div class="field-sub-content" id="field-parks" style="display:block;">
+  <div class="section">
+    <h3>🌿 State Parks & Nature</h3>
+    <p>Many Texas state parks offer free or low-cost entry. Check for Junior Ranger programs!</p>
+  </div>
+  <div class="cards" id="field-parks-cards">
+    <div class="card">
+      <h3>🦕 Dinosaur Valley State Park</h3>
+      <p><strong>Where:</strong> Glen Rose, TX</p>
+      <p><strong>What you'll see:</strong> Real dinosaur tracks in the riverbed — best when water is low.</p>
+      <p><strong>What they're learning:</strong> Paleontology, Texas geology, and that dinosaurs really walked here.</p>
+      <p><strong>Don't miss:</strong> Junior Ranger program and the Blue Hole swimming area.</p>
+    </div>
+    <div class="card">
+      <h3>🏔️ Enchanted Rock</h3>
+      <p><strong>Where:</strong> Fredericksburg, TX</p>
+      <p><strong>What you'll see:</strong> A giant pink granite dome you can climb — 360° views from the top.</p>
+      <p><strong>What they're learning:</strong> Geology, erosion, and how ancient rock formations are made.</p>
+      <p><strong>Don't miss:</strong> Reserve ahead — it fills up fast on weekends.</p>
+    </div>
+    <div class="card">
+      <h3>🏜️ Palo Duro Canyon</h3>
+      <p><strong>Where:</strong> Canyon, TX (near Amarillo)</p>
+      <p><strong>What you'll see:</strong> The "Grand Canyon of Texas" — 120 miles of red rock canyon.</p>
+      <p><strong>What they're learning:</strong> Canyon formation, layers of rock, and Texas natural history.</p>
+      <p><strong>Don't miss:</strong> The outdoor musical "Texas" in the summer amphitheater.</p>
+    </div>
+    <div class="card">
+      <h3>🍁 Lost Maples State Park</h3>
+      <p><strong>Where:</strong> Vanderpool, TX</p>
+      <p><strong>What you'll see:</strong> Bigtooth maples in a hidden canyon — stunning fall color in November.</p>
+      <p><strong>What they're learning:</strong> Why some trees change color, bird migration, and canyon ecology.</p>
+      <p><strong>Don't miss:</strong> Go in late October or November for peak color.</p>
+    </div>
+    <div class="card">
+      <h3>🐊 Brazos Bend State Park</h3>
+      <p><strong>Where:</strong> Needville, TX (near Houston)</p>
+      <p><strong>What you'll see:</strong> Alligators in the wild, wetlands, and an observatory with stargazing events.</p>
+      <p><strong>What they're learning:</strong> Wetland ecosystems, reptile behavior, and astronomy.</p>
+      <p><strong>Don't miss:</strong> The George Observatory — public stargazing on Saturday nights.</p>
+    </div>
+    <div class="card">
+      <h3>💧 McKinney Falls State Park</h3>
+      <p><strong>Where:</strong> Austin, TX</p>
+      <p><strong>What you'll see:</strong> Waterfalls, swimming holes, and easy trails — feels wild but close to the city.</p>
+      <p><strong>What they're learning:</strong> How water shapes rock, creek ecosystems, and native plants.</p>
+      <p><strong>Don't miss:</strong> Lower Falls for swimming and rock scrambling.</p>
+    </div>
+  </div>
+  <button class="add-btn" onclick="addNatureCard('field-parks-cards')">+ Add Another Park</button>
+</div>
+
+<!-- Museums -->
+<div class="field-sub-content" id="field-museums" style="display:none;">
+  <div class="section">
+    <h3>🏛️ Museums & Science Centers</h3>
+    <p>Many offer free admission days — check their websites!</p>
+  </div>
+  <div class="cards" id="field-museums-cards">
+    <div class="card">
+      <h3>🦴 Perot Museum of Nature and Science</h3>
+      <p><strong>Where:</strong> Dallas, TX</p>
+      <p><strong>What you'll see:</strong> Dinosaurs, space exhibits, and a hands-on paleontology lab.</p>
+      <p><strong>What they're learning:</strong> Dinosaurs, anatomy, physics, and how scientists work.</p>
+      <p><strong>Don't miss:</strong> The T. rex skeleton and the gem hall.</p>
+    </div>
+    <div class="card">
+      <h3>🔭 Fort Worth Museum of Science and History</h3>
+      <p><strong>Where:</strong> Fort Worth, TX</p>
+      <p><strong>What you'll see:</strong> Planetarium, children's wing, and the Cattle Raisers Museum next door.</p>
+      <p><strong>What they're learning:</strong> Space, Texas history, and hands-on STEM.</p>
+      <p><strong>Don't miss:</strong> The Noble Planetarium shows.</p>
+    </div>
+    <div class="card">
+      <h3>🚀 Space Center Houston</h3>
+      <p><strong>Where:</strong> Houston, TX</p>
+      <p><strong>What you'll see:</strong> NASA artifacts, astronaut gallery, and a tram tour of Johnson Space Center.</p>
+      <p><strong>What they're learning:</strong> Space exploration, rocket science, and Texas's role in space.</p>
+      <p><strong>Don't miss:</strong> The Saturn V rocket and Mission Control.</p>
+    </div>
+    <div class="card">
+      <h3>🔬 The DoSeum</h3>
+      <p><strong>Where:</strong> San Antonio, TX</p>
+      <p><strong>What you'll see:</strong> Children's museum focused on STEM, literacy, and art.</p>
+      <p><strong>What they're learning:</strong> Problem-solving, reading, science, and creativity.</p>
+      <p><strong>Don't miss:</strong> The Innovation Pavilion and Spy Academy.</p>
+    </div>
+    <div class="card">
+      <h3>🤠 Bullock Texas State History Museum</h3>
+      <p><strong>Where:</strong> Austin, TX</p>
+      <p><strong>What you'll see:</strong> Three floors of Texas history from early peoples to modern day.</p>
+      <p><strong>What they're learning:</strong> Texas history, good citizenship, and how the state was shaped.</p>
+      <p><strong>Don't miss:</strong> The La Belle shipwreck exhibit and IMAX theater.</p>
+    </div>
+    <div class="card">
+      <h3>🤠 Frontier Texas!</h3>
+      <p><strong>Where:</strong> Abilene, TX</p>
+      <p><strong>What you'll see:</strong> Interactive Texas frontier history with life-sized hologram figures.</p>
+      <p><strong>What they're learning:</strong> Frontier life, Native American history, and Texas settlement.</p>
+      <p><strong>Don't miss:</strong> The hologram theater — it feels like the people are right there.</p>
+    </div>
+  </div>
+  <button class="add-btn" onclick="addNatureCard('field-museums-cards')">+ Add Another Museum</button>
+</div>
+
+<!-- Farms -->
+<div class="field-sub-content" id="field-farms" style="display:none;">
+  <div class="section">
+    <h3>🐄 Farms & Agriculture</h3>
+    <p>Seasonal picks and hands-on farm experiences.</p>
+  </div>
+  <div class="cards" id="field-farms-cards">
+    <div class="card">
+      <h3>🌸 Bluebonnet Fields</h3>
+      <p><strong>Where:</strong> Hill Country, TX (everywhere in spring)</p>
+      <p><strong>What you'll see:</strong> Iconic Texas wildflower season — March to April. Free and everywhere!</p>
+      <p><strong>What they're learning:</strong> Wildflower identification, seasons, and Texas ecology.</p>
+      <p><strong>Don't miss:</strong> Willow City Loop for the best displays.</p>
+    </div>
+    <div class="card">
+      <h3>🍓 Sweet Berry Farm</h3>
+      <p><strong>Where:</strong> Marble Falls, TX</p>
+      <p><strong>What you'll see:</strong> Pick-your-own strawberries (spring) and pumpkins (fall).</p>
+      <p><strong>What they're learning:</strong> Where food comes from, counting, and farm life.</p>
+      <p><strong>Don't miss:</strong> The hayrides and homemade ice cream.</p>
+    </div>
+    <div class="card">
+      <h3>👨‍🍳 Central Market Cooking Classes</h3>
+      <p><strong>Where:</strong> Various locations</p>
+      <p><strong>What you'll see:</strong> Hands-on cooking classes for kids — check the calendar for family events.</p>
+      <p><strong>What they're learning:</strong> Math (measuring), following instructions, and kitchen confidence.</p>
+      <p><strong>Don't miss:</strong> Saturday morning kids' classes.</p>
+    </div>
+    <div class="card">
+      <h3>🥬 Dallas Farmers Market</h3>
+      <p><strong>Where:</strong> Dallas, TX</p>
+      <p><strong>What you'll see:</strong> Year-round market with kids events, cooking demos, and local food education.</p>
+      <p><strong>What they're learning:</strong> Local food systems, seasonality, and meeting the people who grow food.</p>
+      <p><strong>Don't miss:</strong> The Shed for local artisans and food trucks.</p>
+    </div>
+    <div class="card">
+      <h3>🎡 Texas State Fair</h3>
+      <p><strong>Where:</strong> Dallas, TX (fall)</p>
+      <p><strong>What you'll see:</strong> Livestock shows, agriculture exhibits, and Big Tex himself.</p>
+      <p><strong>What they're learning:</strong> Agriculture, animal husbandry, and Texas culture.</p>
+      <p><strong>Don't miss:</strong> The livestock barns and the butter sculpture.</p>
+    </div>
+  </div>
+  <button class="add-btn" onclick="addNatureCard('field-farms-cards')">+ Add Another Farm</button>
+</div>
+
+<!-- History -->
+<div class="field-sub-content" id="field-history" style="display:none;">
+  <div class="section">
+    <h3>🤠 History & Culture</h3>
+    <p>Walk where Texas history happened.</p>
+  </div>
+  <div class="cards" id="field-history-cards">
+    <div class="card">
+      <h3>📜 Washington-on-the-Brazos</h3>
+      <p><strong>Where:</strong> Washington, TX</p>
+      <p><strong>What you'll see:</strong> Where the Texas Declaration of Independence was signed in 1836.</p>
+      <p><strong>What they're learning:</strong> Texas independence, early government, and how a nation is born.</p>
+      <p><strong>Don't miss:</strong> Independence Hall replica and Barrington Living History Farm.</p>
+    </div>
+    <div class="card">
+      <h3>⛪ San Antonio Missions</h3>
+      <p><strong>Where:</strong> San Antonio, TX</p>
+      <p><strong>What you'll see:</strong> Four UNESCO World Heritage missions — free to visit and walk through.</p>
+      <p><strong>What they're learning:</strong> Spanish colonial history, architecture, and early Texas cultures.</p>
+      <p><strong>Don't miss:</strong> Mission San José — the "Queen of the Missions."</p>
+    </div>
+    <div class="card">
+      <h3>🐂 Fort Worth Stockyards</h3>
+      <p><strong>Where:</strong> Fort Worth, TX</p>
+      <p><strong>What you'll see:</strong> Daily cattle drive reenactments, rodeo, and historic stockyards.</p>
+      <p><strong>What they're learning:</strong> Cattle industry, cowboy culture, and Texas's ranching heritage.</p>
+      <p><strong>Don't miss:</strong> The 11:30 AM and 4 PM cattle drives — free!</p>
+    </div>
+    <div class="card">
+      <h3>🏡 LBJ Ranch</h3>
+      <p><strong>Where:</strong> Stonewall, TX</p>
+      <p><strong>What you'll see:</strong> The Texas White House — President Johnson's home and ranch.</p>
+      <p><strong>What they're learning:</strong> Presidential history, 1960s America, and Texas's role in national politics.</p>
+      <p><strong>Don't miss:</strong> The driving tour of the ranch grounds.</p>
+    </div>
+    <div class="card">
+      <h3>🏛️ Sixth Floor Museum</h3>
+      <p><strong>Where:</strong> Dallas, TX</p>
+      <p><strong>What you'll see:</strong> The site where JFK was assassinated — now a museum about his life and legacy.</p>
+      <p><strong>What they're learning:</strong> American history, the presidency, and how one event changed a nation.</p>
+      <p><strong>Don't miss:</strong> The window view and the audio guide.</p>
+    </div>
+    <div class="card">
+      <h3>🇨🇿 Czech Heritage Museum</h3>
+      <p><strong>Where:</strong> La Grange, TX</p>
+      <p><strong>What you'll see:</strong> Texas Czech history — immigration, culture, and traditions.</p>
+      <p><strong>What they're learning:</strong> Immigration stories, cultural diversity, and how communities form.</p>
+      <p><strong>Don't miss:</strong> The genealogy research corner.</p>
+    </div>
+  </div>
+  <button class="add-btn" onclick="addNatureCard('field-history-cards')">+ Add Another Historical Site</button>
+</div>
+
+<!-- Zoos & Aquariums -->
+<div class="field-sub-content" id="field-zoos" style="display:none;">
+  <div class="section">
+    <h3>🐠 Zoos & Aquariums</h3>
+    <p>Meet animals from around the world — close to home.</p>
+  </div>
+  <div class="cards" id="field-zoos-cards">
+    <div class="card">
+      <h3>🦁 Dallas Zoo</h3>
+      <p><strong>Where:</strong> Dallas, TX</p>
+      <p><strong>What you'll see:</strong> The largest zoological park in Texas — 2,000+ animals.</p>
+      <p><strong>What they're learning:</strong> Animal habitats, conservation, and ecosystems.</p>
+      <p><strong>Don't miss:</strong> The Giants of the Savanna and the monorail.</p>
+    </div>
+    <div class="card">
+      <h3>🐘 Fort Worth Zoo</h3>
+      <p><strong>Where:</strong> Fort Worth, TX</p>
+      <p><strong>What you'll see:</strong> Ranked one of the top zoos in the nation — 7,000+ animals.</p>
+      <p><strong>What they're learning:</strong> Animal behavior, habitats, and endangered species.</p>
+      <p><strong>Don't miss:</strong> Texas Wild! and the penguin exhibit.</p>
+    </div>
+    <div class="card">
+      <h3>🐬 Texas State Aquarium</h3>
+      <p><strong>Where:</strong> Corpus Christi, TX</p>
+      <p><strong>What you'll see:</strong> Gulf marine life — dolphins, sharks, sea turtles, and touch tanks.</p>
+      <p><strong>What they're learning:</strong> Marine biology, Gulf ecosystems, and ocean conservation.</p>
+      <p><strong>Don't miss:</strong> The dolphin presentation and the touch pool.</p>
+    </div>
+    <div class="card">
+      <h3>🐟 Sea Center Texas</h3>
+      <p><strong>Where:</strong> Lake Jackson, TX</p>
+      <p><strong>What you'll see:</strong> Free marine hatchery with fish exhibits and touch tanks.</p>
+      <p><strong>What they're learning:</strong> Fish life cycles, hatchery science, and conservation.</p>
+      <p><strong>Don't miss:</strong> It's free! And the outdoor fish ponds.</p>
+    </div>
+    <div class="card">
+      <h3>🦒 Cameron Park Zoo</h3>
+      <p><strong>Where:</strong> Waco, TX</p>
+      <p><strong>What you'll see:</strong> Natural habitat zoo along the Brazos River — 1,700+ animals.</p>
+      <p><strong>What they're learning:</strong> Animal habitats, African wildlife, and conservation.</p>
+      <p><strong>Don't miss:</strong> The Brazos River Country trail and the orangutan exhibit.</p>
+    </div>
+  </div>
+  <button class="add-btn" onclick="addNatureCard('field-zoos-cards')">+ Add Another Zoo or Aquarium</button>
+</div>
+
+<!-- Trip Tracker -->
+<div class="field-sub-content" id="field-tracker" style="display:none;">
+  <div class="section">
+    <h3>📝 Trip Tracker</h3>
+    <p>Keep a record of where you've been and what you learned.</p>
+  </div>
+  <div class="card">
+    <table style="width:100%;border-collapse:collapse;margin-bottom:16px;">
+      <thead>
+        <tr>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:left;">Date</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:left;">Where We Went</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:left;">What We Learned</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:center;">Rating</th>
+        </tr>
+      </thead>
+      <tbody id="trip-tracker-body">
+        <tr>
+          <td style="padding:10px;border:1px solid var(--border-color);"><input type="text" placeholder="__" style="background:transparent;border:none;width:90px;color:var(--text);font-size:0.95em;"></td>
+          <td style="padding:10px;border:1px solid var(--border-color);"><input type="text" placeholder="Where?" style="background:transparent;border:none;width:100%;color:var(--text);font-size:0.95em;"></td>
+          <td style="padding:10px;border:1px solid var(--border-color);"><input type="text" placeholder="What?" style="background:transparent;border:none;width:100%;color:var(--text);font-size:0.95em;"></td>
+          <td style="padding:10px;border:1px solid var(--border-color);text-align:center;"><span class="trip-rating" contenteditable="true">⭐⭐⭐⭐⭐</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <button class="add-btn" onclick="addTripRow()">+ Add Another Trip</button>
+  </div>
+  <div class="card" style="margin-top:16px;">
+    <h3>🎒 Packing Checklist</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:12px;">
+      <label><input type="checkbox"> Water bottles</label>
+      <label><input type="checkbox"> Snacks</label>
+      <label><input type="checkbox"> Sunscreen</label>
+      <label><input type="checkbox"> Hats</label>
+      <label><input type="checkbox"> Bug spray</label>
+      <label><input type="checkbox"> Wet wipes</label>
+      <label><input type="checkbox"> Nature journal</label>
+      <label><input type="checkbox"> Colored pencils</label>
+      <label><input type="checkbox"> Camera</label>
+      <label><input type="checkbox"> First aid kit</label>
+      <label><input type="checkbox"> Blanket</label>
+      <label><input type="checkbox"> Cash for parking</label>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px;">
+    <h3>🤠 Texas Tips</h3>
+    <p><strong>Best season for outdoor trips:</strong> October–April (summer is brutal)</p>
+    <p><strong>State Parks Pass:</strong> $70/year covers entry to 80+ parks</p>
+    <p><strong>Free museum days:</strong> Many museums have free days — check websites</p>
+    <p><strong>Hydration:</strong> Always bring more water than you think you need</p>
+  </div>
+</div>
+
+<!-- Budget Tracker -->
+<div class="field-sub-content" id="field-budget" style="display:none;">
+  <div class="section">
+    <h3>💰 Budget Tracker</h3>
+    <p>Track what you spend on field trips — see where your money goes.</p>
+  </div>
+  <div class="cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:20px;">
+    <div class="card" style="text-align:center;">
+      <h4 style="margin:0 0 8px;">Monthly Budget</h4>
+      <p style="font-size:1.8rem;color:var(--accent-purple,#8b5cf6);margin:0;">$<span contenteditable="true" id="monthly-budget" placeholder="0">0</span></p>
+    </div>
+    <div class="card" style="text-align:center;">
+      <h4 style="margin:0 0 8px;">Total Spent</h4>
+      <p style="font-size:1.8rem;color:var(--accent-purple,#8b5cf6);margin:0;">$<span id="total-spent">0</span></p>
+    </div>
+    <div class="card" style="text-align:center;">
+      <h4 style="margin:0 0 8px;">Remaining</h4>
+      <p style="font-size:1.8rem;color:var(--accent-purple,#8b5cf6);margin:0;">$<span id="budget-remaining">0</span></p>
+    </div>
+    <div class="card" style="text-align:center;">
+      <h4 style="margin:0 0 8px;">Trips This Year</h4>
+      <p style="font-size:1.8rem;color:var(--accent-purple,#8b5cf6);margin:0;"><span id="year-trip-count">0</span></p>
+    </div>
+  </div>
+  <div class="card">
+    <h3>💸 Expense Log</h3>
+    <table style="width:100%;border-collapse:collapse;margin-bottom:16px;">
+      <thead>
+        <tr>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:left;">Date</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:left;">Destination</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:left;">Category</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:right;">Admission</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:right;">Gas/Parking</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:right;">Food</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:right;">Other</th>
+          <th style="padding:10px;border:1px solid var(--border-color);text-align:right;">Total</th>
+        </tr>
+      </thead>
+      <tbody id="budget-tracker-body">
+        <tr class="budget-row">
+          <td style="padding:8px;border:1px solid var(--border-color);"><input type="text" placeholder="__" style="background:transparent;border:none;width:80px;color:var(--text);font-size:0.9em;"></td>
+          <td style="padding:8px;border:1px solid var(--border-color);"><input type="text" placeholder="Where?" style="background:transparent;border:none;width:100%;color:var(--text);font-size:0.9em;"></td>
+          <td style="padding:8px;border:1px solid var(--border-color);"><select style="background:transparent;border:1px solid var(--border-color);color:var(--text);font-size:0.85em;border-radius:4px;padding:4px;"><option>Free</option><option>State Park</option><option>Museum</option><option>Zoo/Aquarium</option><option>Farm</option><option>History</option><option>Other</option></select></td>
+          <td style="padding:8px;border:1px solid var(--border-color);text-align:right;"><input type="number" placeholder="0" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td>
+          <td style="padding:8px;border:1px solid var(--border-color);text-align:right;"><input type="number" placeholder="0" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td>
+          <td style="padding:8px;border:1px solid var(--border-color);text-align:right;"><input type="number" placeholder="0" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td>
+          <td style="padding:8px;border:1px solid var(--border-color);text-align:right;"><input type="number" placeholder="0" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td>
+          <td style="padding:8px;border:1px solid var(--border-color);text-align:right;"><span class="row-total">0</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <button class="add-btn" onclick="addBudgetRow()">+ Add Another Expense</button>
+  </div>
+  <div class="cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:16px;">
+    <div class="card"><h3>💡 Free Days</h3><p>Many museums offer free admission on specific weekdays — check their websites and plan around them.</p></div>
+    <div class="card"><h3>🎫 Memberships</h3><p>If you visit a zoo or museum 3+ times a year, a membership pays for itself — and many include reciprocal entry to other facilities.</p></div>
+    <div class="card"><h3>🌳 State Parks Pass</h3><p>$70/year covers entry to 80+ Texas state parks for the whole family. Pays for itself in 3-4 visits.</p></div>
+    <div class="card"><h3>👥 Group Rates</h3><p>Coordinate with other homeschool families for group discounts — many places offer school rates.</p></div>
+    <div class="card"><h3>🥪 Pack Lunch</h3><p>Bring your own food and snacks — save $30-50 per trip. Many parks have picnic areas.</p></div>
+    <div class="card"><h3>📚 Library Passes</h3><p>Many libraries offer free or discounted museum passes — ask at your local branch.</p></div>
+  </div>
+  <div class="card" style="margin-top:16px;">
+    <h3>📊 Annual Summary</h3>
+    <p><strong>Total trips this year:</strong> <span id="annual-trip-count">0</span></p>
+    <p><strong>Total spent this year:</strong> $<span id="annual-total-spent">0</span></p>
+    <p><strong>Average cost per trip:</strong> $<span id="avg-cost">0.00</span></p>
+  </div>
+</div>
+
+</div>
+<!-- END FIELD TRIPS TAB -->
+<script>
+function showFieldSubTab(tabId, btn) {
+  document.querySelectorAll('.field-sub-content').forEach(el => { el.style.display = 'none'; });
+  var target = document.getElementById('field-' + tabId);
+  if (target) target.style.display = 'block';
+  var subBtns = btn.parentElement.querySelectorAll('.sub-tab-btn');
+  subBtns.forEach(b => { b.style.background = 'transparent'; b.style.color = 'var(--text)'; });
+  btn.style.background = 'var(--accent-gold)'; btn.style.color = 'var(--dark)';
+}
+function addTripRow() {
+  var tbody = document.getElementById('trip-tracker-body');
+  if (!tbody) return;
+  var row = tbody.insertRow();
+  row.innerHTML = '<td style="padding:10px; border:1px solid var(--border-color);"><input type="text" contenteditable="true" placeholder="__" style="background:transparent;border:none;width:90px;color:var(--text);font-size:0.95em;"></td><td style="padding:10px; border:1px solid var(--border-color);"><input type="text" contenteditable="true" placeholder="Where?" style="background:transparent;border:none;width:100%;color:var(--text);font-size:0.95em;"></td><td style="padding:10px; border:1px solid var(--border-color);"><input type="text" contenteditable="true" placeholder="What?" style="background:transparent;border:none;width:100%;color:var(--text);font-size:0.95em;"></td><td style="padding:10px; border:1px solid var(--border-color); text-align:center;"><span class="trip-rating" contenteditable="true">⭐⭐⭐⭐⭐</span></td>';
+}
+
+function addBudgetRow() {
+  var tbody = document.getElementById('budget-tracker-body');
+  if (!tbody) return;
+  var row = tbody.insertRow();
+  row.className = 'budget-row';
+  row.innerHTML = '<td style="padding:8px; border:1px solid var(--border-color);"><input type="text" placeholder="__/__/__" style="background:transparent;border:none;width:80px;color:var(--text);font-size:0.9em;"></td><td style="padding:8px; border:1px solid var(--border-color);"><input type="text" placeholder="Where?" style="background:transparent;border:none;width:100%;color:var(--text);font-size:0.9em;"></td><td style="padding:8px; border:1px solid var(--border-color);"><select style="background:transparent;border:1px solid var(--border-color);color:var(--text);font-size:0.85em;border-radius:4px;padding:4px;"><option>Free</option><option>State Park</option><option>Museum</option><option>Zoo/Aquarium</option><option>Farm</option><option>History</option><option>Other</option></select></td><td style="padding:8px; border:1px solid var(--border-color); text-align:right;"><input type="number" placeholder="0.00" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td><td style="padding:8px; border:1px solid var(--border-color); text-align:right;"><input type="number" placeholder="0.00" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td><td style="padding:8px; border:1px solid var(--border-color); text-align:right;"><input type="number" placeholder="0.00" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td><td style="padding:8px; border:1px solid var(--border-color); text-align:right;"><input type="number" placeholder="0.00" class="cost-input" style="background:transparent;border:none;width:70px;color:var(--text);font-size:0.9em;text-align:right;"></td><td style="padding:8px; border:1px solid var(--border-color); text-align:right; font-weight:bold; color:var(--accent-gold);">$<span class="row-total">0.00</span></td>';
+  attachRowListeners(row);
+  updateBudgetSummary();
+}
+function attachRowListeners(row) {
+  var inputs = row.querySelectorAll('.cost-input');
+  inputs.forEach(function(input) { input.addEventListener('input', function() { updateRowTotal(row); updateBudgetSummary(); }); });
+}
+function updateRowTotal(row) {
+  var inputs = row.querySelectorAll('.cost-input');
+  var total = 0;
+  inputs.forEach(function(input) { total += parseFloat(input.value) || 0; });
+  var totalSpan = row.querySelector('.row-total');
+  if (totalSpan) totalSpan.textContent = total.toFixed(2);
+}
+function updateBudgetSummary() {
+  var rows = document.querySelectorAll('.budget-row');
+  var grandTotal = 0;
+  var tripCount = rows.length;
+  rows.forEach(function(row) { var inputs = row.querySelectorAll('.cost-input'); var rowTotal = 0; inputs.forEach(function(input) { rowTotal += parseFloat(input.value) || 0; }); grandTotal += rowTotal; });
+  var budgetEl = document.getElementById('monthly-budget');
+  var monthlyBudget = parseFloat(budgetEl ? budgetEl.textContent : '0') || 0;
+  if (document.getElementById('total-spent')) document.getElementById('total-spent').textContent = grandTotal.toFixed(2);
+  if (document.getElementById('remaining-budget')) document.getElementById('remaining-budget').textContent = (monthlyBudget - grandTotal).toFixed(2);
+  if (document.getElementById('trip-count')) document.getElementById('trip-count').textContent = tripCount;
+  if (document.getElementById('year-total')) document.getElementById('year-total').textContent = grandTotal.toFixed(2);
+  if (document.getElementById('year-trip-count')) document.getElementById('year-trip-count').textContent = tripCount;
+  if (document.getElementById('avg-cost')) document.getElementById('avg-cost').textContent = tripCount > 0 ? (grandTotal / tripCount).toFixed(2) : '0.00';
+}
+document.addEventListener('DOMContentLoaded', function() { document.querySelectorAll('.budget-row').forEach(function(row) { attachRowListeners(row); }); updateBudgetSummary(); });
+</script>
+</body>
+</html>
